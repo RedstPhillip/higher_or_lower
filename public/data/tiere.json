@@ -208,5 +208,257 @@
     "wert": 150,
     "bild": "bilder/tiere/delfin.webp",
     "quelle": "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin"
+  },
+  {
+    "id": "hausschwein",
+    "name": "Hausschwein",
+    "wert": 200,
+    "bild": "bilder/tiere/hausschwein.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg"
+  },
+  {
+    "id": "schaf",
+    "name": "Schaf",
+    "wert": 70,
+    "bild": "bilder/tiere/schaf.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg"
+  },
+  {
+    "id": "ziege",
+    "name": "Ziege",
+    "wert": 50,
+    "bild": "bilder/tiere/ziege.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg"
+  },
+  {
+    "id": "huhn",
+    "name": "Huhn",
+    "wert": 2.5,
+    "bild": "bilder/tiere/huhn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg"
+  },
+  {
+    "id": "kaninchen",
+    "name": "Kaninchen",
+    "wert": 2,
+    "bild": "bilder/tiere/kaninchen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Heimtier_004_2023_08_26.jpg"
+  },
+  {
+    "id": "igel",
+    "name": "Igel",
+    "wert": 1,
+    "bild": "bilder/tiere/igel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg"
+  },
+  {
+    "id": "eichhoernchen",
+    "name": "Eichhörnchen",
+    "wert": 0.3,
+    "bild": "bilder/tiere/eichhoernchen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg"
+  },
+  {
+    "id": "biber",
+    "name": "Biber",
+    "wert": 20,
+    "bild": "bilder/tiere/biber.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg"
+  },
+  {
+    "id": "dachs",
+    "name": "Dachs",
+    "wert": 12,
+    "bild": "bilder/tiere/dachs.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_Drenthe.jpg"
+  },
+  {
+    "id": "reh",
+    "name": "Reh",
+    "wert": 22,
+    "bild": "bilder/tiere/reh.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Roe_deer_(Capreolus_capreolus)_young_male_Cumnor.jpg"
+  },
+  {
+    "id": "rothirsch",
+    "name": "Rothirsch",
+    "wert": 160,
+    "bild": "bilder/tiere/rothirsch.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg"
+  },
+  {
+    "id": "wildschwein",
+    "name": "Wildschwein",
+    "wert": 100,
+    "bild": "bilder/tiere/wildschwein.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Wildschwein,_N%C3%A4he_Pulverstampftor_(cropped).jpg"
+  },
+  {
+    "id": "luchs",
+    "name": "Luchs",
+    "wert": 20,
+    "bild": "bilder/tiere/luchs.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg"
+  },
+  {
+    "id": "leopard",
+    "name": "Leopard",
+    "wert": 60,
+    "bild": "bilder/tiere/leopard.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:African_leopard_male_(cropped).jpg"
+  },
+  {
+    "id": "gepard",
+    "name": "Gepard",
+    "wert": 50,
+    "bild": "bilder/tiere/gepard.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Male_cheetah_facing_left_in_South_Africa.jpg"
+  },
+  {
+    "id": "jaguar",
+    "name": "Jaguar",
+    "wert": 90,
+    "bild": "bilder/tiere/jaguar.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Standing_jaguar.jpg"
+  },
+  {
+    "id": "schimpanse",
+    "name": "Schimpanse",
+    "wert": 50,
+    "bild": "bilder/tiere/schimpanse.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "orang-utan",
+    "name": "Orang-Utan",
+    "wert": 60,
+    "bild": "bilder/tiere/orang-utan.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Tanjung_Puting30477.jpg"
+  },
+  {
+    "id": "walross",
+    "name": "Walross",
+    "wert": 1200,
+    "bild": "bilder/tiere/walross.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park,_Novaya_Zemlya_2015-2.jpg"
+  },
+  {
+    "id": "seehund",
+    "name": "Seehund",
+    "wert": 100,
+    "bild": "bilder/tiere/seehund.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Common_seal_(Phoca_vitulina)_2.jpg"
+  },
+  {
+    "id": "pottwal",
+    "name": "Pottwal",
+    "wert": 35000,
+    "bild": "bilder/tiere/pottwal.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg"
+  },
+  {
+    "id": "buckelwal",
+    "name": "Buckelwal",
+    "wert": 30000,
+    "bild": "bilder/tiere/buckelwal.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+  },
+  {
+    "id": "anakonda",
+    "name": "Anakonda",
+    "wert": 50,
+    "bild": "bilder/tiere/anakonda.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sucuri_verde.jpg"
+  },
+  {
+    "id": "komodowaran",
+    "name": "Komodowaran",
+    "wert": 70,
+    "bild": "bilder/tiere/komodowaran.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg"
+  },
+  {
+    "id": "riesenschildkroete",
+    "name": "Galápagos-Riesenschildkröte",
+    "wert": 250,
+    "bild": "bilder/tiere/riesenschildkroete.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Galapagos_giant_tortoise_Geochelone_elephantopus.jpg"
+  },
+  {
+    "id": "andenkondor",
+    "name": "Andenkondor",
+    "wert": 12,
+    "bild": "bilder/tiere/andenkondor.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:AndeanCondorMale.jpg"
+  },
+  {
+    "id": "weisskopfseeadler",
+    "name": "Weißkopfseeadler",
+    "wert": 5,
+    "bild": "bilder/tiere/weisskopfseeadler.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+  },
+  {
+    "id": "flamingo",
+    "name": "Flamingo",
+    "wert": 3,
+    "bild": "bilder/tiere/flamingo.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:American_Flamingo_JG.jpg"
+  },
+  {
+    "id": "emu",
+    "name": "Emu",
+    "wert": 40,
+    "bild": "bilder/tiere/emu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Emu_1_-_Tidbinbilla.jpg"
+  },
+  {
+    "id": "alpaka",
+    "name": "Alpaka",
+    "wert": 65,
+    "bild": "bilder/tiere/alpaka.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Alpaca_in_Higashiyama_Zoo_-_1.jpg"
+  },
+  {
+    "id": "bison",
+    "name": "Bison",
+    "wert": 700,
+    "bild": "bilder/tiere/bison.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:American_bison_k5680-1.jpg"
+  },
+  {
+    "id": "okapi",
+    "name": "Okapi",
+    "wert": 250,
+    "bild": "bilder/tiere/okapi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg"
+  },
+  {
+    "id": "wasserschwein",
+    "name": "Wasserschwein",
+    "wert": 50,
+    "bild": "bilder/tiere/wasserschwein.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Capybaracropped.jpg"
+  },
+  {
+    "id": "murmeltier",
+    "name": "Murmeltier",
+    "wert": 5,
+    "bild": "bilder/tiere/murmeltier.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:071_Wild_marmot_at_Grand_Muveran_Nature_Reserve_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "steinbock",
+    "name": "Steinbock",
+    "wert": 70,
+    "bild": "bilder/tiere/steinbock.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:003_Wild_Alpine_Ibex_Sunset_Creux_du_Van_Mont_Racine_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "chihuahua",
+    "name": "Chihuahua",
+    "wert": 2,
+    "bild": "bilder/tiere/chihuahua.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
   }
 ]
