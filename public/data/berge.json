@@ -427,7 +427,7 @@
     "id": "popocatepetl",
     "name": "Popocatépetl",
     "wikidata": "Q181157",
-    "wert": 5452,
+    "wert": 5393,
     "bild": "bilder/berge/popocatepetl.webp",
     "quelle": "https://commons.wikimedia.org/wiki/File:Mexico-Popocatepetl.jpg"
   },
@@ -470,5 +470,357 @@
     "wert": 4207,
     "bild": "bilder/berge/mauna-kea.webp",
     "quelle": "https://commons.wikimedia.org/wiki/File:Mauna_Kea_from_the_ocean.jpg"
+  },
+  {
+    "id": "similaun",
+    "name": "Similaun",
+    "wikidata": "Q697937",
+    "wert": 3597,
+    "bild": "bilder/berge/similaun.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Similaun_1.jpg"
+  },
+  {
+    "id": "hochalmspitze",
+    "name": "Hochalmspitze",
+    "wikidata": "Q667041",
+    "wert": 3360,
+    "bild": "bilder/berge/hochalmspitze.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Taury_2.jpg"
+  },
+  {
+    "id": "ankogel",
+    "name": "Ankogel",
+    "wikidata": "Q557416",
+    "wert": 3252,
+    "bild": "bilder/berge/ankogel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Ankogel.jpg"
+  },
+  {
+    "id": "piz-buin",
+    "name": "Piz Buin",
+    "wikidata": "Q16588",
+    "wert": 3312,
+    "bild": "bilder/berge/piz-buin.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Piz_Buin_vom_Ochsentaler_Gletscher_HQ.jpg"
+  },
+  {
+    "id": "parseierspitze",
+    "name": "Parseierspitze",
+    "wikidata": "Q697931",
+    "wert": 3036,
+    "bild": "bilder/berge/parseierspitze.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Patrolscharte_mit_Gatschkopf_und_Parseierspitze.jpg"
+  },
+  {
+    "id": "sonnblick",
+    "name": "Hoher Sonnblick",
+    "wikidata": "Q877393",
+    "wert": 3106,
+    "bild": "bilder/berge/sonnblick.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sonnblick_Hocharn_Jul2007.jpg"
+  },
+  {
+    "id": "untersberg",
+    "name": "Untersberg",
+    "wikidata": "Q369269",
+    "wert": 1972,
+    "bild": "bilder/berge/untersberg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Untersberg_salzburg_sunset.jpg"
+  },
+  {
+    "id": "oetscher",
+    "name": "Ötscher",
+    "wikidata": "Q307436",
+    "wert": 1893,
+    "bild": "bilder/berge/oetscher.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Annaberg_-_%C3%96tscher,_Ostansicht.JPG"
+  },
+  {
+    "id": "hochschwab",
+    "name": "Hochschwab",
+    "wikidata": "Q685441",
+    "wert": 2277,
+    "bild": "bilder/berge/hochschwab.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Hochschwab.jpg"
+  },
+  {
+    "id": "weisshorn",
+    "name": "Weisshorn",
+    "wikidata": "Q15122",
+    "wert": 4505,
+    "bild": "bilder/berge/weisshorn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Alps.jpg"
+  },
+  {
+    "id": "dom",
+    "name": "Dom",
+    "wikidata": "Q15117",
+    "wert": 4546,
+    "bild": "bilder/berge/dom.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Dom_of_Mischabel.jpg"
+  },
+  {
+    "id": "finsteraarhorn",
+    "name": "Finsteraarhorn",
+    "wikidata": "Q15127",
+    "wert": 4274,
+    "bild": "bilder/berge/finsteraarhorn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Finsteraarhorn_(view_from_the_east).jpg"
+  },
+  {
+    "id": "moench",
+    "name": "Mönch",
+    "wikidata": "Q16525",
+    "wert": 4110,
+    "bild": "bilder/berge/moench.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:M%C3%B6nch_and_Eigergletscher.jpg"
+  },
+  {
+    "id": "titlis",
+    "name": "Titlis",
+    "wikidata": "Q15138",
+    "wert": 3238,
+    "bild": "bilder/berge/titlis.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Titlis_W.jpg"
+  },
+  {
+    "id": "pilatus",
+    "name": "Pilatus",
+    "wikidata": "Q15265",
+    "wert": 2128,
+    "bild": "bilder/berge/pilatus.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Luzern_-_Mount_Pilatus_-_March_2019_(01).jpg"
+  },
+  {
+    "id": "rigi",
+    "name": "Rigi",
+    "wikidata": "Q15291",
+    "wert": 1797,
+    "bild": "bilder/berge/rigi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Lauerzersee.jpg"
+  },
+  {
+    "id": "monte-viso",
+    "name": "Monte Viso",
+    "wikidata": "Q1248",
+    "wert": 3841,
+    "bild": "bilder/berge/monte-viso.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Monviso001.jpg"
+  },
+  {
+    "id": "gran-paradiso",
+    "name": "Gran Paradiso",
+    "wikidata": "Q1372",
+    "wert": 4061,
+    "bild": "bilder/berge/gran-paradiso.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Gran_Paradiso.jpg"
+  },
+  {
+    "id": "marmolada",
+    "name": "Marmolata",
+    "wikidata": "Q203241",
+    "wert": 3343,
+    "bild": "bilder/berge/marmolada.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Marmolata,_3343m.jpg"
+  },
+  {
+    "id": "grosser-arber",
+    "name": "Großer Arber",
+    "wikidata": "Q260073",
+    "wert": 1456,
+    "bild": "bilder/berge/grosser-arber.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Grosser-Arber-002.jpg"
+  },
+  {
+    "id": "fichtelberg",
+    "name": "Fichtelberg",
+    "wikidata": "Q164561",
+    "wert": 1215,
+    "bild": "bilder/berge/fichtelberg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Fichtelberg-Blick-1.jpg"
+  },
+  {
+    "id": "schneekoppe",
+    "name": "Schneekoppe",
+    "wikidata": "Q617511",
+    "wert": 1603,
+    "bild": "bilder/berge/schneekoppe.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:%C5%9Anie%C5%BCka_z_zachodu.jpg"
+  },
+  {
+    "id": "gerlsdorfer-spitze",
+    "name": "Gerlsdorfer Spitze",
+    "wikidata": "Q81213",
+    "wert": 2654,
+    "bild": "bilder/berge/gerlsdorfer-spitze.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Gerlachovsk%C3%BD_%C5%A1t%C3%ADt_z_Gran%C3%A1tovej_l%C3%A1vky.jpg"
+  },
+  {
+    "id": "mulhacen",
+    "name": "Mulhacén",
+    "wikidata": "Q209528",
+    "wert": 3479,
+    "bild": "bilder/berge/mulhacen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Alcazaba,_Punta_de_la_Cornisa_y_Mulhac%C3%A9n_3.479_m.jpg"
+  },
+  {
+    "id": "aneto",
+    "name": "Aneto",
+    "wikidata": "Q208081",
+    "wert": 3404,
+    "bild": "bilder/berge/aneto.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Aneto_01.jpg"
+  },
+  {
+    "id": "musala",
+    "name": "Musala",
+    "wikidata": "Q209341",
+    "wert": 2925,
+    "bild": "bilder/berge/musala.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Musala_IMG_1447.jpg"
+  },
+  {
+    "id": "shishapangma",
+    "name": "Shishapangma",
+    "wikidata": "Q105124",
+    "wert": 8027,
+    "bild": "bilder/berge/shishapangma.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:8,013m_Shishapangma_Tibet_China_%E8%A5%BF%E8%97%8F_%E5%B8%8C%E5%A4%8F%E9%82%A6%E9%A9%AC%E5%B3%B0_-_panoramio.jpg"
+  },
+  {
+    "id": "gasherbrum",
+    "name": "Gasherbrum I",
+    "wikidata": "Q187138",
+    "wert": 8080,
+    "bild": "bilder/berge/gasherbrum.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:HiddenPeak.jpg"
+  },
+  {
+    "id": "broad-peak",
+    "name": "Broad Peak",
+    "wikidata": "Q180996",
+    "wert": 8051,
+    "bild": "bilder/berge/broad-peak.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:7_15_BroadPeak.jpg"
+  },
+  {
+    "id": "manaslu",
+    "name": "Manaslu",
+    "wikidata": "Q170070",
+    "wert": 8163,
+    "bild": "bilder/berge/manaslu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sunrise,_Manaslu.jpg"
+  },
+  {
+    "id": "ama-dablam",
+    "name": "Ama Dablam",
+    "wikidata": "Q451697",
+    "wert": 6814,
+    "bild": "bilder/berge/ama-dablam.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg"
+  },
+  {
+    "id": "mount-logan",
+    "name": "Mount Logan",
+    "wikidata": "Q120306",
+    "wert": 5959,
+    "bild": "bilder/berge/mount-logan.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mount_Logan.jpg"
+  },
+  {
+    "id": "pico-de-orizaba",
+    "name": "Pico de Orizaba",
+    "wikidata": "Q238147",
+    "wert": 5636,
+    "bild": "bilder/berge/pico-de-orizaba.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pico_de_Orizaba_desde_Hidalgo,_Puebla.jpg"
+  },
+  {
+    "id": "mount-hood",
+    "name": "Mount Hood",
+    "wikidata": "Q275662",
+    "wert": 3425,
+    "bild": "bilder/berge/mount-hood.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Oregon_Mount_Hood_from_Trillium_Lake_2024.jpg"
+  },
+  {
+    "id": "mount-shasta",
+    "name": "Mount Shasta",
+    "wikidata": "Q748355",
+    "wert": 4322,
+    "bild": "bilder/berge/mount-shasta.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:MtShasta_aerial.JPG"
+  },
+  {
+    "id": "grand-teton",
+    "name": "Grand Teton",
+    "wikidata": "Q2078034",
+    "wert": 4199,
+    "bild": "bilder/berge/grand-teton.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Grand_Teton_from_Hurricane_Pass_2026.jpg"
+  },
+  {
+    "id": "ojos-del-salado",
+    "name": "Ojos del Salado",
+    "wikidata": "Q233836",
+    "wert": 6893,
+    "bild": "bilder/berge/ojos-del-salado.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Ojos_del_Salado_looming_big_on_the_horizon.jpg"
+  },
+  {
+    "id": "fitz-roy",
+    "name": "Fitz Roy",
+    "wikidata": "Q215138",
+    "wert": 3406,
+    "bild": "bilder/berge/fitz-roy.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:1952-01-31_-_Lionel_Terray,_Fitzroy,_d%C3%A9dicace_-_NB.jpg"
+  },
+  {
+    "id": "mount-stanley",
+    "name": "Mount Stanley",
+    "wikidata": "Q221666",
+    "wert": 5109,
+    "bild": "bilder/berge/mount-stanley.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:MtStanley_2.JPG"
+  },
+  {
+    "id": "kamerunberg",
+    "name": "Kamerunberg",
+    "wikidata": "Q190562",
+    "wert": 4040,
+    "bild": "bilder/berge/kamerunberg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mount_Cameroon_view_from_Buea_(Soppo).jpg"
+  },
+  {
+    "id": "mount-erebus",
+    "name": "Mount Erebus",
+    "wikidata": "Q188982",
+    "wert": 3794,
+    "bild": "bilder/berge/mount-erebus.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mt_erebus.jpg"
+  },
+  {
+    "id": "ruapehu",
+    "name": "Ruapehu",
+    "wikidata": "Q207284",
+    "wert": 2797,
+    "bild": "bilder/berge/ruapehu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mount_Ruapehu_October_9,_2023_(cropped).jpg"
+  },
+  {
+    "id": "kailash",
+    "name": "Kailash",
+    "wikidata": "Q229107",
+    "wert": 6638,
+    "bild": "bilder/berge/kailash.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Kailash_north.JPG"
+  },
+  {
+    "id": "yushan",
+    "name": "Yushan",
+    "wikidata": "Q500275",
+    "wert": 3952,
+    "bild": "bilder/berge/yushan.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Yushan_main_east_peak%2BHuang_Chung_Yu%E9%BB%83%E4%B8%AD%E4%BD%91%2B9030.png"
   }
 ]
