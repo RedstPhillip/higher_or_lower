@@ -198,5 +198,277 @@
     "wert": 2501,
     "bild": "bilder/berge/saentis.webp",
     "quelle": "https://en.wikipedia.org/wiki/S%C3%A4ntis"
+  },
+  {
+    "id": "lhotse",
+    "name": "Lhotse",
+    "wikidata": "Q168702",
+    "wert": 8516,
+    "bild": "bilder/berge/lhotse.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Lhotse-fromChukhungRi.jpg"
+  },
+  {
+    "id": "makalu",
+    "name": "Makalu",
+    "wikidata": "Q169986",
+    "wert": 8485,
+    "bild": "bilder/berge/makalu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mt._Makalu_Area,_Nepal_38.jpg"
+  },
+  {
+    "id": "cho-oyu",
+    "name": "Cho Oyu",
+    "wikidata": "Q170089",
+    "wert": 8188,
+    "bild": "bilder/berge/cho-oyu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Chooyu.jpg"
+  },
+  {
+    "id": "dhaulagiri",
+    "name": "Dhaulagiri",
+    "wikidata": "Q165440",
+    "wert": 8167,
+    "bild": "bilder/berge/dhaulagiri.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Dhaulagiri_-_view_from_aircraft.jpg"
+  },
+  {
+    "id": "nanga-parbat",
+    "name": "Nanga Parbat",
+    "wikidata": "Q130736",
+    "wert": 8126,
+    "bild": "bilder/berge/nanga-parbat.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Fairy_Meadows_and_the_view_of_Nanga_Parbat.jpg"
+  },
+  {
+    "id": "eiger",
+    "name": "Eiger",
+    "wikidata": "Q4425",
+    "wert": 3967,
+    "bild": "bilder/berge/eiger.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:North_face.jpg"
+  },
+  {
+    "id": "jungfrau",
+    "name": "Jungfrau",
+    "wikidata": "Q15312",
+    "wert": 4158,
+    "bild": "bilder/berge/jungfrau.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Jungfrau03.jpg"
+  },
+  {
+    "id": "dufourspitze",
+    "name": "Dufourspitze",
+    "wikidata": "Q3403",
+    "wert": 4634,
+    "bild": "bilder/berge/dufourspitze.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Monte_Rosa_summit.jpg"
+  },
+  {
+    "id": "piz-bernina",
+    "name": "Piz Bernina",
+    "wikidata": "Q15132",
+    "wert": 4048,
+    "bild": "bilder/berge/piz-bernina.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:PizBernina3.jpg"
+  },
+  {
+    "id": "watzmann",
+    "name": "Watzmann",
+    "wikidata": "Q163919",
+    "wert": 2713,
+    "bild": "bilder/berge/watzmann.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Watzmann_von_Norden.jpg"
+  },
+  {
+    "id": "grossvenediger",
+    "name": "Großvenediger",
+    "wikidata": "Q697907",
+    "wert": 3657,
+    "bild": "bilder/berge/grossvenediger.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fvenediger_von_Osten.jpg"
+  },
+  {
+    "id": "hochkoenig",
+    "name": "Hochkönig",
+    "wikidata": "Q262545",
+    "wert": 2941,
+    "bild": "bilder/berge/hochkoenig.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Hochkoenig.jpg"
+  },
+  {
+    "id": "schneeberg",
+    "name": "Schneeberg",
+    "wikidata": "Q143330",
+    "wert": 2076,
+    "bild": "bilder/berge/schneeberg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Puchberg_-_Schneeberg.JPG"
+  },
+  {
+    "id": "feldberg",
+    "name": "Feldberg",
+    "wikidata": "Q316401",
+    "wert": 1494,
+    "bild": "bilder/berge/feldberg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:20041230-01144-Feldberggipfel.jpg"
+  },
+  {
+    "id": "brocken",
+    "name": "Brocken",
+    "wikidata": "Q155721",
+    "wert": 1141,
+    "bild": "bilder/berge/brocken.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Brocken_vom_Torfhaus.jpg"
+  },
+  {
+    "id": "olymp",
+    "name": "Olymp",
+    "wikidata": "Q80344",
+    "wert": 2918,
+    "bild": "bilder/berge/olymp.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Olympus_National_Park_30.jpg"
+  },
+  {
+    "id": "teide",
+    "name": "Teide",
+    "wikidata": "Q38954",
+    "wert": 3715,
+    "bild": "bilder/berge/teide.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Roque_Cinchado_und_Teide.jpg"
+  },
+  {
+    "id": "mont-ventoux",
+    "name": "Mont Ventoux",
+    "wikidata": "Q209064",
+    "wert": 1910,
+    "bild": "bilder/berge/mont-ventoux.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mont_Ventoux_090927.jpg"
+  },
+  {
+    "id": "triglav",
+    "name": "Triglav",
+    "wikidata": "Q1024",
+    "wert": 2864,
+    "bild": "bilder/berge/triglav.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Triglav.jpg"
+  },
+  {
+    "id": "chimborazo",
+    "name": "Chimborazo",
+    "wikidata": "Q14081",
+    "wert": 6263,
+    "bild": "bilder/berge/chimborazo.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Chimborazo,_aspecto_norte,_Ecuador._(26354503702).jpg"
+  },
+  {
+    "id": "cotopaxi",
+    "name": "Cotopaxi",
+    "wikidata": "Q181476",
+    "wert": 5897,
+    "bild": "bilder/berge/cotopaxi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Cotopaxi_volcano_2008-06-27T1322.jpg"
+  },
+  {
+    "id": "mount-whitney",
+    "name": "Mount Whitney",
+    "wikidata": "Q235539",
+    "wert": 4421,
+    "bild": "bilder/berge/mount-whitney.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mount_Whitney_2003-03-25.jpg"
+  },
+  {
+    "id": "mount-st-helens",
+    "name": "Mount St. Helens",
+    "wikidata": "Q4675",
+    "wert": 2549,
+    "bild": "bilder/berge/mount-st-helens.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:MSH82_st_helens_plume_from_harrys_ridge_05-19-82.jpg"
+  },
+  {
+    "id": "ararat",
+    "name": "Ararat",
+    "wikidata": "Q72303",
+    "wert": 5137,
+    "bild": "bilder/berge/ararat.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mount_Ararat_and_the_Yerevan_skyline_in_spring_(50mm).jpg"
+  },
+  {
+    "id": "damavand",
+    "name": "Damavand",
+    "wikidata": "Q40758",
+    "wert": 5610,
+    "bild": "bilder/berge/damavand.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:981012-Damavand-South-IMG_9861-2.jpg"
+  },
+  {
+    "id": "kinabalu",
+    "name": "Kinabalu",
+    "wikidata": "Q60967",
+    "wert": 4095,
+    "bild": "bilder/berge/kinabalu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg"
+  },
+  {
+    "id": "vinson",
+    "name": "Mount Vinson",
+    "wikidata": "Q163758",
+    "wert": 4892,
+    "bild": "bilder/berge/vinson.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mount_Vinson_from_NW_at_Vinson_Plateau_by_Christian_Stangl_(flickr).jpg"
+  },
+  {
+    "id": "puncak-jaya",
+    "name": "Puncak Jaya",
+    "wikidata": "Q1045888",
+    "wert": 4884,
+    "bild": "bilder/berge/puncak-jaya.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Carstenzs_Piramida_Mountain.jpg"
+  },
+  {
+    "id": "popocatepetl",
+    "name": "Popocatépetl",
+    "wikidata": "Q181157",
+    "wert": 5452,
+    "bild": "bilder/berge/popocatepetl.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mexico-Popocatepetl.jpg"
+  },
+  {
+    "id": "huascaran",
+    "name": "Huascarán",
+    "wikidata": "Q200935",
+    "wert": 6768,
+    "bild": "bilder/berge/huascaran.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Nevado_Huascar%C3%A1n_(south_view).jpg"
+  },
+  {
+    "id": "zuckerhut",
+    "name": "Zuckerhut",
+    "wikidata": "Q210722",
+    "wert": 395,
+    "bild": "bilder/berge/zuckerhut.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg"
+  },
+  {
+    "id": "uluru",
+    "name": "Uluru",
+    "wikidata": "Q33910",
+    "wert": 863,
+    "bild": "bilder/berge/uluru.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:ULURU.jpg"
+  },
+  {
+    "id": "snowdon",
+    "name": "Snowdon",
+    "wikidata": "Q217142",
+    "wert": 1085,
+    "bild": "bilder/berge/snowdon.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Snowdon_massif.jpg"
+  },
+  {
+    "id": "mauna-kea",
+    "name": "Mauna Kea",
+    "wikidata": "Q131230",
+    "wert": 4207,
+    "bild": "bilder/berge/mauna-kea.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mauna_Kea_from_the_ocean.jpg"
   }
 ]
