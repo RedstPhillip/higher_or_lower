@@ -5,7 +5,7 @@
     "wikidata": "Q513",
     "wert": 8849,
     "bild": "bilder/berge/everest.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Everest"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mt._Everest_from_Gokyo_Ri_November_5,_2012.jpg"
   },
   {
     "id": "k2",
@@ -13,7 +13,7 @@
     "wikidata": "Q43512",
     "wert": 8611,
     "bild": "bilder/berge/k2.webp",
-    "quelle": "https://en.wikipedia.org/wiki/K2"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Chogori.jpg"
   },
   {
     "id": "kangchendzoenga",
@@ -21,7 +21,7 @@
     "wikidata": "Q82019",
     "wert": 8586,
     "bild": "bilder/berge/kangchendzoenga.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Kangchenjunga"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Kangchenjunga_PangPema.JPG"
   },
   {
     "id": "mont-blanc",
@@ -29,7 +29,7 @@
     "wikidata": "Q583",
     "wert": 4806,
     "bild": "bilder/berge/mont-blanc.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mont_Blanc"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mont_Blanc_Aiguille.jpg"
   },
   {
     "id": "matterhorn",
@@ -37,7 +37,7 @@
     "wikidata": "Q1374",
     "wert": 4478,
     "bild": "bilder/berge/matterhorn.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Matterhorn_from_Domh%C3%BCtte_-_2.jpg"
   },
   {
     "id": "grossglockner",
@@ -45,7 +45,7 @@
     "wikidata": "Q3388",
     "wert": 3798,
     "bild": "bilder/berge/grossglockner.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Grossglockner"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_from_behind_the_glass_panorama_tower.JPG"
   },
   {
     "id": "zugspitze",
@@ -53,7 +53,7 @@
     "wikidata": "Q3375",
     "wert": 2962,
     "bild": "bilder/berge/zugspitze.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Zugspitze"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Zugspitze_2.JPG"
   },
   {
     "id": "kilimandscharo",
@@ -61,7 +61,7 @@
     "wikidata": "Q7296",
     "wert": 5895,
     "bild": "bilder/berge/kilimandscharo.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg"
   },
   {
     "id": "denali",
@@ -69,7 +69,7 @@
     "wikidata": "Q130018",
     "wert": 6190,
     "bild": "bilder/berge/denali.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Denali"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Wonder_Lake_and_Denali.jpg"
   },
   {
     "id": "aconcagua",
@@ -77,7 +77,7 @@
     "wikidata": "Q39739",
     "wert": 6962,
     "bild": "bilder/berge/aconcagua.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Aconcagua"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Aconcagua2016.jpg"
   },
   {
     "id": "fuji",
@@ -85,7 +85,7 @@
     "wikidata": "Q39231",
     "wert": 3777,
     "bild": "bilder/berge/fuji.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Fuji"
+    "quelle": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg"
   },
   {
     "id": "aetna",
@@ -93,7 +93,7 @@
     "wikidata": "Q16990",
     "wert": 3403,
     "bild": "bilder/berge/aetna.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Etna"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mt_Etna_and_Catania1.jpg"
   },
   {
     "id": "kosciuszko",
@@ -101,7 +101,7 @@
     "wikidata": "Q178167",
     "wert": 2228,
     "bild": "bilder/berge/kosciuszko.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Kosciuszko"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Kosciuszko_main_range_from_Scammel_Spur_Lookout_(cropped).jpg"
   },
   {
     "id": "elbrus",
@@ -109,7 +109,7 @@
     "wikidata": "Q43105",
     "wert": 5642,
     "bild": "bilder/berge/elbrus.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Elbrus"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mount_Elbrus_(cropped).jpg"
   },
   {
     "id": "rainier",
@@ -117,7 +117,7 @@
     "wikidata": "Q194057",
     "wert": 4389,
     "bild": "bilder/berge/rainier.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Rainier"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg"
   },
   {
     "id": "tafelberg",
@@ -125,7 +125,7 @@
     "wikidata": "Q213360",
     "wert": 1085,
     "bild": "bilder/berge/tafelberg.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Table_Mountain"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg"
   },
   {
     "id": "dachstein",
@@ -133,7 +133,7 @@
     "wikidata": "Q686841",
     "wert": 2995,
     "bild": "bilder/berge/dachstein.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Hoher_Dachstein"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Hoher_Dachstein5830.JPG"
   },
   {
     "id": "ben-nevis",
@@ -141,7 +141,7 @@
     "wikidata": "Q104674",
     "wert": 1345,
     "bild": "bilder/berge/ben-nevis.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Ben_Nevis"
+    "quelle": "https://commons.wikimedia.org/wiki/File:BenNevis2005.jpg"
   },
   {
     "id": "vesuv",
@@ -149,7 +149,7 @@
     "wikidata": "Q524",
     "wert": 1281,
     "bild": "bilder/berge/vesuv.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Il_cratere_del_Vulcano_-_panoramio.jpg"
   },
   {
     "id": "mount-kenya",
@@ -157,7 +157,7 @@
     "wikidata": "Q172070",
     "wert": 5199,
     "bild": "bilder/berge/mount-kenya.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
+    "quelle": "https://commons.wikimedia.org/wiki/File:MtKenya.jpg"
   },
   {
     "id": "aoraki",
@@ -165,7 +165,7 @@
     "wikidata": "Q5059",
     "wert": 3724,
     "bild": "bilder/berge/aoraki.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Aoraki_Mount_Cook.JPG"
   },
   {
     "id": "annapurna",
@@ -173,7 +173,7 @@
     "wikidata": "Q16466024",
     "wert": 8091,
     "bild": "bilder/berge/annapurna.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Annapurna"
+    "quelle": "https://commons.wikimedia.org/wiki/File:South_Face_of_Annapurna_I_(Main).jpg"
   },
   {
     "id": "ortler",
@@ -181,7 +181,7 @@
     "wikidata": "Q650695",
     "wert": 3905,
     "bild": "bilder/berge/ortler.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Ortler"
+    "quelle": "https://commons.wikimedia.org/wiki/File:L'Ortler.jpg"
   },
   {
     "id": "wildspitze",
@@ -189,7 +189,7 @@
     "wikidata": "Q679277",
     "wert": 3768,
     "bild": "bilder/berge/wildspitze.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Wildspitze"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Wildspitzefromtiefenbachkogel.JPG"
   },
   {
     "id": "saentis",
@@ -197,7 +197,7 @@
     "wikidata": "Q15224",
     "wert": 2501,
     "bild": "bilder/berge/saentis.webp",
-    "quelle": "https://en.wikipedia.org/wiki/S%C3%A4ntis"
+    "quelle": "https://commons.wikimedia.org/wiki/File:S%C3%A4ntis_mountain_by_sunset.jpg"
   },
   {
     "id": "lhotse",

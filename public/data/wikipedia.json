@@ -5,7 +5,7 @@
     "wikipedia": "Wetter",
     "wert": 1832,
     "bild": "bilder/wikipedia/wetter.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Weather"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg"
   },
   {
     "id": "pizza",
@@ -13,7 +13,7 @@
     "wikipedia": "Pizza",
     "wert": 17860,
     "bild": "bilder/wikipedia/pizza.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Pizza"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg"
   },
   {
     "id": "sushi",
@@ -21,7 +21,7 @@
     "wikipedia": "Sushi",
     "wert": 6672,
     "bild": "bilder/wikipedia/sushi.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Sushi"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sushi_platter.jpg"
   },
   {
     "id": "doener",
@@ -29,7 +29,7 @@
     "wikipedia": "Döner Kebab",
     "wert": 9397,
     "bild": "bilder/wikipedia/doener.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Doner_kebab"
+    "quelle": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_kebab_slicing.jpg"
   },
   {
     "id": "kaffee",
@@ -37,7 +37,7 @@
     "wikipedia": "Kaffee",
     "wert": 22085,
     "bild": "bilder/wikipedia/kaffee.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Coffee"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg"
   },
   {
     "id": "bier",
@@ -45,7 +45,7 @@
     "wikipedia": "Bier",
     "wert": 4817,
     "bild": "bilder/wikipedia/bier.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Beer"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Jeju_beer_09_(cropped).jpg"
   },
   {
     "id": "hund",
@@ -53,7 +53,7 @@
     "wikipedia": "Haushund",
     "wert": 10845,
     "bild": "bilder/wikipedia/hund.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Dog"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Blue_merle_koolie_short_coat_heading_sheep_(cropped).jpg"
   },
   {
     "id": "fussball",
@@ -61,7 +61,7 @@
     "wikipedia": "Fußball",
     "wert": 13667,
     "bild": "bilder/wikipedia/fussball.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Adidas_Trionda_ball.jpg"
   },
   {
     "id": "schach",
@@ -69,7 +69,7 @@
     "wikipedia": "Schach",
     "wert": 16299,
     "bild": "bilder/wikipedia/schach.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Chess"
+    "quelle": "https://commons.wikimedia.org/wiki/File:ChessSet.jpg"
   },
   {
     "id": "christbaum",
@@ -77,7 +77,7 @@
     "wikipedia": "Weihnachtsbaum",
     "wert": 12619,
     "bild": "bilder/wikipedia/christbaum.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Christmas_tree"
+    "quelle": "https://commons.wikimedia.org/wiki/File:A1_Christmas_Tree_photo.jpg"
   },
   {
     "id": "mond",
@@ -85,7 +85,7 @@
     "wikipedia": "Mond",
     "wert": 17622,
     "bild": "bilder/wikipedia/mond.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Moon"
+    "quelle": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg"
   },
   {
     "id": "eiffelturm",
@@ -93,7 +93,7 @@
     "wikipedia": "Eiffelturm",
     "wert": 20519,
     "bild": "bilder/wikipedia/eiffelturm.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Eiffel_Tower"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_Wikimedia_Commons_(cropped).jpg"
   },
   {
     "id": "achterbahn",
@@ -101,7 +101,7 @@
     "wikipedia": "Achterbahn",
     "wert": 1272,
     "bild": "bilder/wikipedia/achterbahn.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Roller_coaster"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Luna_Park_Melbourne_scenic_railway.jpg"
   },
   {
     "id": "sauna",
@@ -109,7 +109,7 @@
     "wikipedia": "Sauna",
     "wert": 3297,
     "bild": "bilder/wikipedia/sauna.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Sauna"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sauna_2.jpg"
   },
   {
     "id": "heissluftballon",
@@ -117,7 +117,7 @@
     "wikipedia": "Heißluftballon",
     "wert": 1420,
     "bild": "bilder/wikipedia/heissluftballon.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Hot_air_balloon"
+    "quelle": "https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg"
   },
   {
     "id": "pyramiden",
@@ -125,7 +125,7 @@
     "wikipedia": "Pyramiden von Gizeh",
     "wert": 13493,
     "bild": "bilder/wikipedia/pyramiden.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg"
   },
   {
     "id": "schnitzel",
@@ -133,7 +133,7 @@
     "wikipedia": "Wiener Schnitzel",
     "wert": 3961,
     "bild": "bilder/wikipedia/schnitzel.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Wiener_schnitzel"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Wiener-Schnitzel02.jpg"
   },
   {
     "id": "mozart",
@@ -141,7 +141,7 @@
     "wikipedia": "Wolfgang Amadeus Mozart",
     "wert": 39146,
     "bild": "bilder/wikipedia/mozart.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+    "quelle": "https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg"
   },
   {
     "id": "tennis",
@@ -149,7 +149,7 @@
     "wikipedia": "Tennis",
     "wert": 3785,
     "bild": "bilder/wikipedia/tennis.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Tennis_ball"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Closeup_of_a_tennis_ball_(2).jpg"
   },
   {
     "id": "sonnenfinsternis",
@@ -157,7 +157,7 @@
     "wikipedia": "Sonnenfinsternis",
     "wert": 2620,
     "bild": "bilder/wikipedia/sonnenfinsternis.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Solar_eclipse"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg"
   },
   {
     "id": "polarlicht",
@@ -165,7 +165,7 @@
     "wikipedia": "Polarlicht",
     "wert": 8961,
     "bild": "bilder/wikipedia/polarlicht.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Aurora"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg"
   },
   {
     "id": "schwimmbad",
@@ -173,7 +173,7 @@
     "wikipedia": "Schwimmbad",
     "wert": 441,
     "bild": "bilder/wikipedia/schwimmbad.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Swimming_pool"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Backyardpool.jpg"
   },
   {
     "id": "eis",
@@ -181,7 +181,7 @@
     "wikipedia": "Speiseeis",
     "wert": 1736,
     "bild": "bilder/wikipedia/eis.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Ice_cream"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg"
   },
   {
     "id": "lasagne",
@@ -189,7 +189,7 @@
     "wikipedia": "Lasagne",
     "wert": 2253,
     "bild": "bilder/wikipedia/lasagne.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Lasagna"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Lasagne_-_stonesoup.jpg"
   },
   {
     "id": "vulkan",
@@ -197,7 +197,7 @@
     "wikipedia": "Vulkan",
     "wert": 4836,
     "bild": "bilder/wikipedia/vulkan.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Volcano"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Augustine_volcano_Jan_24_2006_-_Cyrus_Read.jpg"
   },
   {
     "id": "hamster",
@@ -205,7 +205,7 @@
     "wikipedia": "Hamster",
     "wert": 5015,
     "bild": "bilder/wikipedia/hamster.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Golden_hamster"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Golden_hamster_front_1.jpg"
   },
   {
     "id": "palatschinken",
@@ -213,7 +213,7 @@
     "wikipedia": "Palatschinke",
     "wert": 5061,
     "bild": "bilder/wikipedia/palatschinken.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Pancake"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Palatschinken_in_Wien_1.JPG"
   },
   {
     "id": "snowboard",
@@ -221,7 +221,7 @@
     "wikipedia": "Snowboard",
     "wert": 981,
     "bild": "bilder/wikipedia/snowboard.webp",
-    "quelle": "https://en.wikipedia.org/wiki/Snowboarding"
+    "quelle": "https://commons.wikimedia.org/wiki/File:Snowboarding.jpg"
   },
   {
     "id": "apfel",
