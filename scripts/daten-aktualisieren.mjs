@@ -9,10 +9,18 @@ import { readFile, writeFile } from 'node:fs/promises'
 const ORDNER = new URL('../public/data/', import.meta.url)
 const KOPF = { 'User-Agent': 'HigherOrLower-Schulprojekt/1.0 (Vue-Lernprojekt)' }
 
+const warte = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+
+// bei "zu viele Anfragen" (429) etwas warten und nochmal versuchen
 async function ladeJson(url) {
-  const response = await fetch(url, { headers: KOPF })
-  if (!response.ok) throw new Error(`${response.status} bei ${url.slice(0, 80)}…`)
-  return response.json()
+  for (let versuch = 1; ; versuch++) {
+    const response = await fetch(url, { headers: KOPF })
+    if (response.ok) return response.json()
+    if (response.status !== 429 || versuch === 4) {
+      throw new Error(`${response.status} bei ${url.slice(0, 80)}…`)
+    }
+    await warte(10000 * versuch)
+  }
 }
 
 // Die APIs nehmen höchstens 50 Einträge pro Anfrage
@@ -62,8 +70,20 @@ async function wikidataWerte(items, eigenschaft) {
 
 // ---------- Wikipedia ----------
 
-// Seitenaufrufe der deutschen Wikipedia in den letzten 30 Tagen, bis zu 50 Artikel pro Anfrage
+// Seitenaufrufe der deutschen Wikipedia in den letzten 30 Tagen, bis zu 50 Artikel pro Anfrage.
+// Wikipedia lässt bei großen Anfragen manchmal einzelne Zahlen weg -> die fehlenden nochmal fragen.
 async function seitenaufrufe(items) {
+  const werte = {}
+  for (let runde = 1; runde <= 3; runde++) {
+    const fehlen = items.filter((item) => !(item.id in werte))
+    if (fehlen.length === 0) break
+    if (runde > 1) await warte(2000)
+    Object.assign(werte, await seitenaufrufeAbfragen(fehlen))
+  }
+  return werte
+}
+
+async function seitenaufrufeAbfragen(items) {
   const werte = {}
   for (const block of inBloecken(items)) {
     const titel = block.map((item) => item.wikipedia).join('|')
