@@ -460,5 +460,278 @@
     "wert": 2,
     "bild": "bilder/tiere/chihuahua.webp",
     "quelle": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
+  },
+  {
+    "id": "esel",
+    "name": "Esel",
+    "wert": 250,
+    "bild": "bilder/tiere/esel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Donkey_in_Clovelly,_North_Devon,_England.jpg"
+  },
+  {
+    "id": "lama",
+    "name": "Lama",
+    "wert": 140,
+    "bild": "bilder/tiere/lama.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Llamas,_Vernagt-Stausee,_Italy.jpg"
+  },
+  {
+    "id": "wasserbueffel",
+    "name": "Wasserbüffel",
+    "wert": 700,
+    "bild": "bilder/tiere/wasserbueffel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Water_buffalo_at_Rinca.jpg"
+  },
+  {
+    "id": "gnu",
+    "name": "Gnu",
+    "wert": 200,
+    "bild": "bilder/tiere/gnu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Blue_Wildebeest,_Ngorongoro.jpg"
+  },
+  {
+    "id": "elenantilope",
+    "name": "Elenantilope",
+    "wert": 600,
+    "bild": "bilder/tiere/elenantilope.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Taurotragus_oryx_-_young_bull_-_Etosha_2015.jpg"
+  },
+  {
+    "id": "moschusochse",
+    "name": "Moschusochse",
+    "wert": 300,
+    "bild": "bilder/tiere/moschusochse.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Muskox_(Ovibos_moschatus)_male_Dovrefjell_4.jpg"
+  },
+  {
+    "id": "rentier",
+    "name": "Rentier",
+    "wert": 120,
+    "bild": "bilder/tiere/rentier.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg"
+  },
+  {
+    "id": "damhirsch",
+    "name": "Damhirsch",
+    "wert": 60,
+    "bild": "bilder/tiere/damhirsch.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Fallow_deer_in_field.jpg"
+  },
+  {
+    "id": "gaemse",
+    "name": "Gämse",
+    "wert": 35,
+    "bild": "bilder/tiere/gaemse.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:064_Wild_Chamois_Parc_r%C3%A9gional_Chasseral_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "waschbaer",
+    "name": "Waschbär",
+    "wert": 7,
+    "bild": "bilder/tiere/waschbaer.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Raccoon_in_Central_Park_(35264).jpg"
+  },
+  {
+    "id": "stinktier",
+    "name": "Stinktier",
+    "wert": 3,
+    "bild": "bilder/tiere/stinktier.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Skunk_about_to_spray.jpg"
+  },
+  {
+    "id": "feldhase",
+    "name": "Feldhase",
+    "wert": 4,
+    "bild": "bilder/tiere/feldhase.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:European_hare_(_Lepus_europaeus).jpg"
+  },
+  {
+    "id": "erdmaennchen",
+    "name": "Erdmännchen",
+    "wert": 0.7,
+    "bild": "bilder/tiere/erdmaennchen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg"
+  },
+  {
+    "id": "ameisenbaer",
+    "name": "Großer Ameisenbär",
+    "wert": 30,
+    "bild": "bilder/tiere/ameisenbaer.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Myresluger2.jpg"
+  },
+  {
+    "id": "guerteltier",
+    "name": "Gürteltier",
+    "wert": 5,
+    "bild": "bilder/tiere/guerteltier.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Dasypus_novemcinctus_en_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg"
+  },
+  {
+    "id": "hyaene",
+    "name": "Tüpfelhyäne",
+    "wert": 60,
+    "bild": "bilder/tiere/hyaene.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Spotted_hyena_(Crocuta_crocuta).jpg"
+  },
+  {
+    "id": "puma",
+    "name": "Puma",
+    "wert": 60,
+    "bild": "bilder/tiere/puma.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mountain_Lion_in_Glacier_National_Park.jpg"
+  },
+  {
+    "id": "schneeleopard",
+    "name": "Schneeleopard",
+    "wert": 45,
+    "bild": "bilder/tiere/schneeleopard.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Irbis4.JPG"
+  },
+  {
+    "id": "roter-panda",
+    "name": "Roter Panda",
+    "wert": 5,
+    "bild": "bilder/tiere/roter-panda.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Red_Panda_(24986761703).jpg"
+  },
+  {
+    "id": "trampeltier",
+    "name": "Trampeltier",
+    "wert": 600,
+    "bild": "bilder/tiere/trampeltier.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Camelus_bactrianus_(55026866188).jpg"
+  },
+  {
+    "id": "see-elefant",
+    "name": "See-Elefant",
+    "wert": 2000,
+    "bild": "bilder/tiere/see-elefant.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:2020-11_Kerguelen_Islands_-_Southern_elephant_seal_30.jpg"
+  },
+  {
+    "id": "narwal",
+    "name": "Narwal",
+    "wert": 1200,
+    "bild": "bilder/tiere/narwal.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D1%80%D0%B2%D0%B0%D0%BB_%D0%B2_%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%90%D1%80%D0%BA%D1%82%D0%B8%D0%BA%D0%B5.jpg"
+  },
+  {
+    "id": "beluga",
+    "name": "Beluga",
+    "wert": 1400,
+    "bild": "bilder/tiere/beluga.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Oceanogr%C3%A0fic_29102004.jpg"
+  },
+  {
+    "id": "seekuh",
+    "name": "Seekuh",
+    "wert": 500,
+    "bild": "bilder/tiere/seekuh.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Manatee_with_calf.PD_-_colour_corrected.jpg"
+  },
+  {
+    "id": "seeotter",
+    "name": "Seeotter",
+    "wert": 30,
+    "bild": "bilder/tiere/seeotter.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sea_Otter_(Enhydra_lutris)_(25169790524)_crop.jpg"
+  },
+  {
+    "id": "mondfisch",
+    "name": "Mondfisch",
+    "wert": 1000,
+    "bild": "bilder/tiere/mondfisch.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mola_mola.jpg"
+  },
+  {
+    "id": "thunfisch",
+    "name": "Roter Thun",
+    "wert": 250,
+    "bild": "bilder/tiere/thunfisch.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bluefin-big.jpg"
+  },
+  {
+    "id": "lachs",
+    "name": "Lachs",
+    "wert": 5,
+    "bild": "bilder/tiere/lachs.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Wst_atlantischer_lachs_stoer_001.jpg"
+  },
+  {
+    "id": "oktopus",
+    "name": "Oktopus",
+    "wert": 3,
+    "bild": "bilder/tiere/oktopus.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Octopus2.jpg"
+  },
+  {
+    "id": "hummer",
+    "name": "Hummer",
+    "wert": 1,
+    "bild": "bilder/tiere/hummer.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:KreeftbijDenOsse.jpg"
+  },
+  {
+    "id": "pfau",
+    "name": "Pfau",
+    "wert": 5,
+    "bild": "bilder/tiere/pfau.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Peacock_on_tree_(52077240794).jpg"
+  },
+  {
+    "id": "truthahn",
+    "name": "Truthahn",
+    "wert": 8,
+    "bild": "bilder/tiere/truthahn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:20260428_tom_wild_turkey_matthaei_botanical_gardens_PD08952.jpg"
+  },
+  {
+    "id": "schwan",
+    "name": "Höckerschwan",
+    "wert": 11,
+    "bild": "bilder/tiere/schwan.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:CygneVaires.jpg"
+  },
+  {
+    "id": "storch",
+    "name": "Weißstorch",
+    "wert": 3.5,
+    "bild": "bilder/tiere/storch.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_Bia%C5%82owieza.jpg"
+  },
+  {
+    "id": "pelikan",
+    "name": "Pelikan",
+    "wert": 8,
+    "bild": "bilder/tiere/pelikan.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Great_white_pelican_(Pelecanus_onocrotalus).jpg"
+  },
+  {
+    "id": "albatros",
+    "name": "Wanderalbatros",
+    "wert": 9,
+    "bild": "bilder/tiere/albatros.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg"
+  },
+  {
+    "id": "leguan",
+    "name": "Grüner Leguan",
+    "wert": 4,
+    "bild": "bilder/tiere/leguan.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Iguana_iguana_(male_resting).jpg"
+  },
+  {
+    "id": "alligator",
+    "name": "Alligator",
+    "wert": 360,
+    "bild": "bilder/tiere/alligator.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:American_Alligator.jpg"
+  },
+  {
+    "id": "koenigskobra",
+    "name": "Königskobra",
+    "wert": 6,
+    "bild": "bilder/tiere/koenigskobra.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:12_-_The_Mystical_King_Cobra_and_Coffee_Forests.jpg"
   }
 ]
