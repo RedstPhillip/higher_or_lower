@@ -3,7 +3,7 @@
     "id": "wetter",
     "name": "Wetter",
     "wikipedia": "Wetter",
-    "wert": 1572,
+    "wert": 1832,
     "bild": "bilder/wikipedia/wetter.webp",
     "quelle": "https://en.wikipedia.org/wiki/Weather"
   },
@@ -19,7 +19,7 @@
     "id": "sushi",
     "name": "Sushi",
     "wikipedia": "Sushi",
-    "wert": 7572,
+    "wert": 6672,
     "bild": "bilder/wikipedia/sushi.webp",
     "quelle": "https://en.wikipedia.org/wiki/Sushi"
   },
@@ -75,7 +75,7 @@
     "id": "christbaum",
     "name": "Christbaum",
     "wikipedia": "Weihnachtsbaum",
-    "wert": 9295,
+    "wert": 12619,
     "bild": "bilder/wikipedia/christbaum.webp",
     "quelle": "https://en.wikipedia.org/wiki/Christmas_tree"
   },
@@ -131,7 +131,7 @@
     "id": "schnitzel",
     "name": "Wiener Schnitzel",
     "wikipedia": "Wiener Schnitzel",
-    "wert": 4139,
+    "wert": 3961,
     "bild": "bilder/wikipedia/schnitzel.webp",
     "quelle": "https://en.wikipedia.org/wiki/Wiener_schnitzel"
   },
@@ -139,7 +139,7 @@
     "id": "mozart",
     "name": "Mozart",
     "wikipedia": "Wolfgang Amadeus Mozart",
-    "wert": 38714,
+    "wert": 39146,
     "bild": "bilder/wikipedia/mozart.webp",
     "quelle": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
   },
@@ -147,7 +147,7 @@
     "id": "tennis",
     "name": "Tennis",
     "wikipedia": "Tennis",
-    "wert": 4014,
+    "wert": 3785,
     "bild": "bilder/wikipedia/tennis.webp",
     "quelle": "https://en.wikipedia.org/wiki/Tennis_ball"
   },
@@ -155,7 +155,7 @@
     "id": "sonnenfinsternis",
     "name": "Sonnenfinsternis",
     "wikipedia": "Sonnenfinsternis",
-    "wert": 2646,
+    "wert": 2620,
     "bild": "bilder/wikipedia/sonnenfinsternis.webp",
     "quelle": "https://en.wikipedia.org/wiki/Solar_eclipse"
   },
@@ -179,7 +179,7 @@
     "id": "eis",
     "name": "Eis",
     "wikipedia": "Speiseeis",
-    "wert": 2021,
+    "wert": 1736,
     "bild": "bilder/wikipedia/eis.webp",
     "quelle": "https://en.wikipedia.org/wiki/Ice_cream"
   },
@@ -195,7 +195,7 @@
     "id": "vulkan",
     "name": "Vulkan",
     "wikipedia": "Vulkan",
-    "wert": 4910,
+    "wert": 4836,
     "bild": "bilder/wikipedia/vulkan.webp",
     "quelle": "https://en.wikipedia.org/wiki/Volcano"
   },
@@ -219,8 +219,320 @@
     "id": "snowboard",
     "name": "Snowboard",
     "wikipedia": "Snowboard",
-    "wert": 901,
+    "wert": 981,
     "bild": "bilder/wikipedia/snowboard.webp",
     "quelle": "https://en.wikipedia.org/wiki/Snowboarding"
+  },
+  {
+    "id": "apfel",
+    "name": "Apfel",
+    "wikipedia": "Apfel",
+    "wert": 1316,
+    "bild": "bilder/wikipedia/apfel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pink_lady_and_cross_section.jpg"
+  },
+  {
+    "id": "banane",
+    "name": "Banane",
+    "wikipedia": "Bananen",
+    "wert": 6505,
+    "bild": "bilder/wikipedia/banane.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg"
+  },
+  {
+    "id": "schokolade",
+    "name": "Schokolade",
+    "wikipedia": "Schokolade",
+    "wert": 4636,
+    "bild": "bilder/wikipedia/schokolade.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg"
+  },
+  {
+    "id": "pommes",
+    "name": "Pommes frites",
+    "wikipedia": "Pommes frites",
+    "wert": 3433,
+    "bild": "bilder/wikipedia/pommes.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG"
+  },
+  {
+    "id": "hamburger",
+    "name": "Hamburger",
+    "wikipedia": "Hamburger",
+    "wert": 4805,
+    "bild": "bilder/wikipedia/hamburger.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:RedDot_Burger.jpg"
+  },
+  {
+    "id": "kaese",
+    "name": "Käse",
+    "wikipedia": "Käse",
+    "wert": 3127,
+    "bild": "bilder/wikipedia/kaese.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg"
+  },
+  {
+    "id": "erdbeere",
+    "name": "Erdbeere",
+    "wikipedia": "Erdbeeren",
+    "wert": 4251,
+    "bild": "bilder/wikipedia/erdbeere.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg"
+  },
+  {
+    "id": "tee",
+    "name": "Tee",
+    "wikipedia": "Tee",
+    "wert": 8200,
+    "bild": "bilder/wikipedia/tee.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Longjing_tea_steeping_in_gaiwan.jpg"
+  },
+  {
+    "id": "wein",
+    "name": "Wein",
+    "wikipedia": "Wein",
+    "wert": 2403,
+    "bild": "bilder/wikipedia/wein.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Red_and_white_wine_in_glass.jpg"
+  },
+  {
+    "id": "hauskatze",
+    "name": "Katze",
+    "wikipedia": "Hauskatze",
+    "wert": 18401,
+    "bild": "bilder/wikipedia/hauskatze.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg"
+  },
+  {
+    "id": "pferd",
+    "name": "Pferd",
+    "wikipedia": "Hauspferd",
+    "wert": 5646,
+    "bild": "bilder/wikipedia/pferd.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Seal_brown_horse_in_Hatfield_Broad_Oak_Essex_England_01.jpg"
+  },
+  {
+    "id": "pinguine",
+    "name": "Pinguine",
+    "wikipedia": "Pinguine",
+    "wert": 7393,
+    "bild": "bilder/wikipedia/pinguine.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:South_Shetland-2016-Deception_Island%E2%80%93Chinstrap_penguin_(Pygoscelis_antarctica)_04.jpg"
+  },
+  {
+    "id": "dinosaurier",
+    "name": "Dinosaurier",
+    "wikipedia": "Dinosaurier",
+    "wert": 11863,
+    "bild": "bilder/wikipedia/dinosaurier.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Brontosaurus_excelsus_remount_in_the_Peabody_Museum.jpg"
+  },
+  {
+    "id": "haie",
+    "name": "Haie",
+    "wikipedia": "Haie",
+    "wert": 8485,
+    "bild": "bilder/wikipedia/haie.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Corl0207_(28225976491).jpg"
+  },
+  {
+    "id": "ostern",
+    "name": "Ostern",
+    "wikipedia": "Ostern",
+    "wert": 3463,
+    "bild": "bilder/wikipedia/ostern.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Easter_basket_filled_with_ham,_horseradish,_colored_eggs_and_white_bread_Carinthia_(Austria),_EU.jpg"
+  },
+  {
+    "id": "halloween",
+    "name": "Halloween",
+    "wikipedia": "Halloween",
+    "wert": 9442,
+    "bild": "bilder/wikipedia/halloween.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Jack-o'-Lantern_2003-10-31.jpg"
+  },
+  {
+    "id": "silvester",
+    "name": "Silvester",
+    "wikipedia": "Silvester",
+    "wert": 4563,
+    "bild": "bilder/wikipedia/silvester.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Fireworks_on_New_Year's_Eve_in_a_small_Swabian_village_(1),_brightened.jpg"
+  },
+  {
+    "id": "olympische-spiele",
+    "name": "Olympische Spiele",
+    "wikipedia": "Olympische Spiele",
+    "wert": 6688,
+    "bild": "bilder/wikipedia/olympische-spiele.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Tokyo2020_The-Olympic-Flame_01.jpg"
+  },
+  {
+    "id": "formel-1",
+    "name": "Formel 1",
+    "wikipedia": "Formel 1",
+    "wert": 17085,
+    "bild": "bilder/wikipedia/formel-1.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:2010_Malaysian_GP_opening_lap.jpg"
+  },
+  {
+    "id": "basketball",
+    "name": "Basketball",
+    "wikipedia": "Basketball",
+    "wert": 6500,
+    "bild": "bilder/wikipedia/basketball.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_(2751923597).jpg"
+  },
+  {
+    "id": "eishockey",
+    "name": "Eishockey",
+    "wikipedia": "Eishockey",
+    "wert": 5748,
+    "bild": "bilder/wikipedia/eishockey.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pittsburgh_Penguins,_Washington_Capitals,_Bryan_Rust_(33744033514).jpg"
+  },
+  {
+    "id": "titanic",
+    "name": "Titanic",
+    "wikipedia": "Titanic (Schiff)",
+    "wert": 34792,
+    "bild": "bilder/wikipedia/titanic.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:RMS_Titanic_3_(cropped_to_ship).jpg"
+  },
+  {
+    "id": "kolosseum",
+    "name": "Kolosseum",
+    "wikipedia": "Kolosseum",
+    "wert": 11823,
+    "bild": "bilder/wikipedia/kolosseum.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg"
+  },
+  {
+    "id": "freiheitsstatue",
+    "name": "Freiheitsstatue",
+    "wikipedia": "Freiheitsstatue",
+    "wert": 14004,
+    "bild": "bilder/wikipedia/freiheitsstatue.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Front_view_of_Statue_of_Liberty_(cropped).jpg"
+  },
+  {
+    "id": "chinesische-mauer",
+    "name": "Chinesische Mauer",
+    "wikipedia": "Chinesische Mauer",
+    "wert": 16071,
+    "bild": "bilder/wikipedia/chinesische-mauer.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+  },
+  {
+    "id": "neuschwanstein",
+    "name": "Schloss Neuschwanstein",
+    "wikipedia": "Schloss Neuschwanstein",
+    "wert": 12783,
+    "bild": "bilder/wikipedia/neuschwanstein.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Schloss_Neuschwanstein_(45_mm).jpg"
+  },
+  {
+    "id": "stonehenge",
+    "name": "Stonehenge",
+    "wikipedia": "Stonehenge",
+    "wert": 10828,
+    "bild": "bilder/wikipedia/stonehenge.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+  },
+  {
+    "id": "einstein",
+    "name": "Albert Einstein",
+    "wikipedia": "Albert Einstein",
+    "wert": 46747,
+    "bild": "bilder/wikipedia/einstein.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
+  },
+  {
+    "id": "da-vinci",
+    "name": "Leonardo da Vinci",
+    "wikipedia": "Leonardo da Vinci",
+    "wert": 36187,
+    "bild": "bilder/wikipedia/da-vinci.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png"
+  },
+  {
+    "id": "napoleon",
+    "name": "Napoleon",
+    "wikipedia": "Napoleon Bonaparte",
+    "wert": 61964,
+    "bild": "bilder/wikipedia/napoleon.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+  },
+  {
+    "id": "schwarzes-loch",
+    "name": "Schwarzes Loch",
+    "wikipedia": "Schwarzes Loch",
+    "wert": 16025,
+    "bild": "bilder/wikipedia/schwarzes-loch.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg"
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "wikipedia": "Mars (Planet)",
+    "wert": 14092,
+    "bild": "bilder/wikipedia/mars.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png"
+  },
+  {
+    "id": "sonne",
+    "name": "Sonne",
+    "wikipedia": "Sonne",
+    "wert": 13083,
+    "bild": "bilder/wikipedia/sonne.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg"
+  },
+  {
+    "id": "regenbogen",
+    "name": "Regenbogen",
+    "wikipedia": "Regenbogen",
+    "wert": 4153,
+    "bild": "bilder/wikipedia/regenbogen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg"
+  },
+  {
+    "id": "blitz",
+    "name": "Blitz",
+    "wikipedia": "Blitz",
+    "wert": 2385,
+    "bild": "bilder/wikipedia/blitz.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg"
+  },
+  {
+    "id": "gitarre",
+    "name": "Gitarre",
+    "wikipedia": "Gitarre",
+    "wert": 6255,
+    "bild": "bilder/wikipedia/gitarre.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:GuitareClassique5.png"
+  },
+  {
+    "id": "klavier",
+    "name": "Klavier",
+    "wikipedia": "Klavier",
+    "wert": 5580,
+    "bild": "bilder/wikipedia/klavier.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG"
+  },
+  {
+    "id": "lego",
+    "name": "Lego",
+    "wikipedia": "Lego",
+    "wert": 9166,
+    "bild": "bilder/wikipedia/lego.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Lego_bricks.jpg"
+  },
+  {
+    "id": "kaugummi",
+    "name": "Kaugummi",
+    "wikipedia": "Kaugummi",
+    "wert": 1950,
+    "bild": "bilder/wikipedia/kaugummi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Chewing_gum_stick.jpg"
   }
 ]
