@@ -214,5 +214,293 @@
     "wert": 249881,
     "bild": "bilder/staedte/venedig.webp",
     "quelle": "https://en.wikipedia.org/wiki/Venice"
+  },
+  {
+    "id": "koeln",
+    "name": "Köln",
+    "wikidata": "Q365",
+    "wert": 1025523,
+    "bild": "bilder/staedte/koeln.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Kranh%C3%A4user_Cologne,_April_2018_-01.jpg"
+  },
+  {
+    "id": "frankfurt",
+    "name": "Frankfurt",
+    "wikidata": "Q1794",
+    "wert": 760656,
+    "bild": "bilder/staedte/frankfurt.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Frankfurt_am_Main,_Central_business_district_(2024).jpg"
+  },
+  {
+    "id": "stuttgart",
+    "name": "Stuttgart",
+    "wikidata": "Q1022",
+    "wert": 609365,
+    "bild": "bilder/staedte/stuttgart.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Neues_Schloss_Schlossplatzspringbrunnen_Schlossplatz_Stuttgart_2015_01.jpg"
+  },
+  {
+    "id": "bern",
+    "name": "Bern",
+    "wikidata": "Q70",
+    "wert": 136988,
+    "bild": "bilder/staedte/bern.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bundeshaus_Bern_2009,_Flooffy.jpg"
+  },
+  {
+    "id": "genf",
+    "name": "Genf",
+    "wikidata": "Q71",
+    "wert": 211152,
+    "bild": "bilder/staedte/genf.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Geneve_2005_001_Ork.ch.jpg"
+  },
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "wikidata": "Q1781",
+    "wert": 1675777,
+    "bild": "bilder/staedte/budapest.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:View_from_Gell%C3%A9rt_Hill_to_the_Danube,_Hungary_-_Budapest_(28493220635).jpg"
+  },
+  {
+    "id": "warschau",
+    "name": "Warschau",
+    "wikidata": "Q270",
+    "wert": 1862402,
+    "bild": "bilder/staedte/warschau.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Aleja_Niepdleglosci_Warsaw_2022_aerial_(cropped).jpg"
+  },
+  {
+    "id": "bruessel",
+    "name": "Brüssel",
+    "wikidata": "Q239",
+    "wert": 195546,
+    "bild": "bilder/staedte/bruessel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Brussels_view_from_Mont_des_Arts,_Brussels,_Belgium_(cropped).jpg"
+  },
+  {
+    "id": "lissabon",
+    "name": "Lissabon",
+    "wikidata": "Q597",
+    "wert": 545796,
+    "bild": "bilder/staedte/lissabon.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg"
+  },
+  {
+    "id": "athen",
+    "name": "Athen",
+    "wikidata": "Q1524",
+    "wert": 643452,
+    "bild": "bilder/staedte/athen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg"
+  },
+  {
+    "id": "stockholm",
+    "name": "Stockholm",
+    "wikidata": "Q1754",
+    "wert": 984748,
+    "bild": "bilder/staedte/stockholm.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Munkbroleden_with_Kornhamstorg_at_Gamla_Stan,_Stockholm,_Sweden_01.jpg"
+  },
+  {
+    "id": "oslo",
+    "name": "Oslo",
+    "wikidata": "Q585",
+    "wert": 717710,
+    "bild": "bilder/staedte/oslo.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Nationaltheatret_evening.jpg"
+  },
+  {
+    "id": "helsinki",
+    "name": "Helsinki",
+    "wikidata": "Q1757",
+    "wert": 694392,
+    "bild": "bilder/staedte/helsinki.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Suomenlinna_(cropped).jpg"
+  },
+  {
+    "id": "dublin",
+    "name": "Dublin",
+    "wikidata": "Q1761",
+    "wert": 592713,
+    "bild": "bilder/staedte/dublin.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg"
+  },
+  {
+    "id": "edinburgh",
+    "name": "Edinburgh",
+    "wikidata": "Q23436",
+    "wert": 488050,
+    "bild": "bilder/staedte/edinburgh.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Skyline_of_Edinburgh.jpg"
+  },
+  {
+    "id": "mailand",
+    "name": "Mailand",
+    "wikidata": "Q490",
+    "wert": 1363093,
+    "bild": "bilder/staedte/mailand.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Milan_Cathedral_from_Piazza_del_Duomo.jpg"
+  },
+  {
+    "id": "neapel",
+    "name": "Neapel",
+    "wikidata": "Q2634",
+    "wert": 901747,
+    "bild": "bilder/staedte/neapel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Napoli_-_Maschio_Angioino_-_202209302342_3.jpg"
+  },
+  {
+    "id": "florenz",
+    "name": "Florenz",
+    "wikidata": "Q2044",
+    "wert": 360603,
+    "bild": "bilder/staedte/florenz.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Firenze_-_Piazzale_Michelangelo,_Firenze,_Italy_-_April_6,_2015_02.jpg"
+  },
+  {
+    "id": "moskau",
+    "name": "Moskau",
+    "wikidata": "Q649",
+    "wert": 13274285,
+    "bild": "bilder/staedte/moskau.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Saint_Basil's_Cathedral_and_the_Red_Square.jpg"
+  },
+  {
+    "id": "chicago",
+    "name": "Chicago",
+    "wikidata": "Q1297",
+    "wert": 2746388,
+    "bild": "bilder/staedte/chicago.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg"
+  },
+  {
+    "id": "san-francisco",
+    "name": "San Francisco",
+    "wikidata": "Q62",
+    "wert": 873965,
+    "bild": "bilder/staedte/san-francisco.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:San_Francisco_skyline_from_Golden_Gate_Bridge,_09_2017.jpg"
+  },
+  {
+    "id": "toronto",
+    "name": "Toronto",
+    "wikidata": "Q172",
+    "wert": 2794356,
+    "bild": "bilder/staedte/toronto.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Toronto_Skyline_from_Snake_Island,_September_11_2026_(01).jpg"
+  },
+  {
+    "id": "mexiko-stadt",
+    "name": "Mexiko-Stadt",
+    "wikidata": "Q1489",
+    "wert": 9209944,
+    "bild": "bilder/staedte/mexiko-stadt.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg"
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires",
+    "wikidata": "Q1486",
+    "wert": 3121707,
+    "bild": "bilder/staedte/buenos-aires.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Puerto_Madero,_Buenos_Aires_(40689219792)_(cropped).jpg"
+  },
+  {
+    "id": "kapstadt",
+    "name": "Kapstadt",
+    "wikidata": "Q5465",
+    "wert": 3776313,
+    "bild": "bilder/staedte/kapstadt.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Camps_bay_(53460319478)_(cropped).jpg"
+  },
+  {
+    "id": "seoul",
+    "name": "Seoul",
+    "wikidata": "Q8684",
+    "wert": 9668465,
+    "bild": "bilder/staedte/seoul.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:%EC%A4%91%ED%99%94%EC%A0%84%EC%9D%98_%EB%82%AE.jpg"
+  },
+  {
+    "id": "peking",
+    "name": "Peking",
+    "wikidata": "Q956",
+    "wert": 21893095,
+    "bild": "bilder/staedte/peking.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Skyline_of_Beijing_CBD_with_B-5906_approaching_(20211016171955)_(1).jpg"
+  },
+  {
+    "id": "shanghai",
+    "name": "Shanghai",
+    "wikidata": "Q8686",
+    "wert": 24870895,
+    "bild": "bilder/staedte/shanghai.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Huangpu_Park_20124-Shanghai_(32208802494).jpg"
+  },
+  {
+    "id": "hongkong",
+    "name": "Hongkong",
+    "wikidata": "Q8646",
+    "wert": 7413070,
+    "bild": "bilder/staedte/hongkong.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Night_Skyline.jpg"
+  },
+  {
+    "id": "bangkok",
+    "name": "Bangkok",
+    "wikidata": "Q1861",
+    "wert": 5676648,
+    "bild": "bilder/staedte/bangkok.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg"
+  },
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "wikidata": "Q1353",
+    "wert": 26495000,
+    "bild": "bilder/staedte/delhi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_2011.jpg"
+  },
+  {
+    "id": "jakarta",
+    "name": "Jakarta",
+    "wikidata": "Q3630",
+    "wert": 11135191,
+    "bild": "bilder/staedte/jakarta.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bundaran_Hotel_Indonesia_(2025)_(cropped).jpg"
+  },
+  {
+    "id": "melbourne",
+    "name": "Melbourne",
+    "wikidata": "Q3141",
+    "wert": 5350705,
+    "bild": "bilder/staedte/melbourne.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Melbourne_skyline_sor.jpg"
+  },
+  {
+    "id": "las-vegas",
+    "name": "Las Vegas",
+    "wikidata": "Q23768",
+    "wert": 641903,
+    "bild": "bilder/staedte/las-vegas.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Center_Strip_Before_Sunrise.jpg"
+  },
+  {
+    "id": "reykjavik",
+    "name": "Reykjavík",
+    "wikidata": "Q1764",
+    "wert": 138772,
+    "bild": "bilder/staedte/reykjavik.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Reykjav%C3%ADk,_view_from_Hallgr%C3%ADmskirkja_(2).jpg"
+  },
+  {
+    "id": "krakau",
+    "name": "Krakau",
+    "wikidata": "Q31487",
+    "wert": 804237,
+    "bild": "bilder/staedte/krakau.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Krakow_Rynek_Glowny_panorama_2.jpg"
   }
 ]
