@@ -7,7 +7,7 @@ SWP-Projekt der 4BWHII.
 
 ## Features
 
-- 4 Kategorien mit je 25–30 Einträgen: **Städte** (Einwohner), **Berge** (Höhe), **Tiere** (Gewicht), **Wikipedia** (Aufrufe eines Artikels in 30 Tagen)
+- 4 Kategorien mit je rund 60 Einträgen: **Städte** (Einwohner), **Berge** (Höhe), **Tiere** (Gewicht), **Wikipedia** (Aufrufe eines Artikels in 30 Tagen)
 - Echte Bilder zu jedem Eintrag, animiertes Hochzählen der Zahlen, Karten-Animation beim Weiterkommen
 - Highscore pro Kategorie (bleibt im Browser gespeichert)
 - Ergebnisseite mit Rang (🥔 bis 👑), Balken bis zum Rekord, Verlauf der Runde und Konfetti bei neuem Rekord
