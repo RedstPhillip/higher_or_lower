@@ -15,6 +15,13 @@ async function ladeJson(url) {
   return response.json()
 }
 
+// Die APIs nehmen höchstens 50 Einträge pro Anfrage
+function inBloecken(liste, groesse = 50) {
+  const bloecke = []
+  for (let i = 0; i < liste.length; i += groesse) bloecke.push(liste.slice(i, i + groesse))
+  return bloecke
+}
+
 const lies = async (datei) => JSON.parse(await readFile(new URL(datei, ORDNER), 'utf8'))
 const schreib = (datei, daten) =>
   writeFile(new URL(datei, ORDNER), JSON.stringify(daten, null, 2) + '\n')
@@ -40,39 +47,43 @@ function besterWert(claims = []) {
 }
 
 async function wikidataWerte(items, eigenschaft) {
-  const ids = items.map((item) => item.wikidata).join('|')
-  const daten = await ladeJson(
-    `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${ids}`
-  )
   const werte = {}
-  for (const item of items) {
-    werte[item.id] = besterWert(daten.entities[item.wikidata]?.claims[eigenschaft])
+  for (const block of inBloecken(items)) {
+    const ids = block.map((item) => item.wikidata).join('|')
+    const daten = await ladeJson(
+      `https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids=${ids}`
+    )
+    for (const item of block) {
+      werte[item.id] = besterWert(daten.entities[item.wikidata]?.claims[eigenschaft])
+    }
   }
   return werte
 }
 
 // ---------- Wikipedia ----------
 
-// Seitenaufrufe der deutschen Wikipedia in den letzten 30 Tagen, alle Artikel in einer Anfrage
+// Seitenaufrufe der deutschen Wikipedia in den letzten 30 Tagen, bis zu 50 Artikel pro Anfrage
 async function seitenaufrufe(items) {
-  const titel = items.map((item) => item.wikipedia).join('|')
-  const daten = await ladeJson(
-    'https://de.wikipedia.org/w/api.php?action=query&format=json&formatversion=2' +
-      `&prop=pageviews&pvipdays=30&redirects=1&titles=${encodeURIComponent(titel)}`
-  )
-
-  // Wikipedia schreibt Titel manchmal um (z. B. Weiterleitungen) -> zurückverfolgen
-  const umbenannt = {}
-  for (const u of [...(daten.query.normalized || []), ...(daten.query.redirects || [])]) {
-    umbenannt[u.to] = umbenannt[u.from] ?? u.from
-  }
-
   const werte = {}
-  for (const seite of daten.query.pages) {
-    const item = items.find((i) => i.wikipedia === (umbenannt[seite.title] ?? seite.title))
-    if (!item || !seite.pageviews) continue
-    // Tage ohne Zahl (heute noch nicht ausgewertet) zählen als 0
-    werte[item.id] = Object.values(seite.pageviews).reduce((summe, tag) => summe + (tag || 0), 0)
+  for (const block of inBloecken(items)) {
+    const titel = block.map((item) => item.wikipedia).join('|')
+    const daten = await ladeJson(
+      'https://de.wikipedia.org/w/api.php?action=query&format=json&formatversion=2' +
+        `&prop=pageviews&pvipdays=30&redirects=1&titles=${encodeURIComponent(titel)}`
+    )
+
+    // Wikipedia schreibt Titel manchmal um (z. B. Weiterleitungen) -> zurückverfolgen
+    const umbenannt = {}
+    for (const u of [...(daten.query.normalized || []), ...(daten.query.redirects || [])]) {
+      umbenannt[u.to] = umbenannt[u.from] ?? u.from
+    }
+
+    for (const seite of daten.query.pages) {
+      const item = block.find((i) => i.wikipedia === (umbenannt[seite.title] ?? seite.title))
+      if (!item || !seite.pageviews) continue
+      // Tage ohne Zahl (heute noch nicht ausgewertet) zählen als 0
+      werte[item.id] = Object.values(seite.pageviews).reduce((summe, tag) => summe + (tag || 0), 0)
+    }
   }
   return werte
 }
