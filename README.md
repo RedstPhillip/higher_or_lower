@@ -7,7 +7,7 @@ SWP-Projekt der 4BWHII.
 
 ## Features
 
-- 4 Kategorien mit je rund 60 Einträgen: **Städte** (Einwohner), **Berge** (Höhe), **Tiere** (Gewicht), **Wikipedia** (Aufrufe eines Artikels in 30 Tagen)
+- 4 Kategorien mit je über 100 Einträgen: **Städte** (Einwohner), **Berge** (Höhe), **Tiere** (Gewicht), **Wikipedia** (Aufrufe eines Artikels in 30 Tagen)
 - Echte Bilder zu jedem Eintrag, animiertes Hochzählen der Zahlen, Karten-Animation beim Weiterkommen
 - Highscore pro Kategorie (bleibt im Browser gespeichert)
 - Ergebnisseite mit Rang (🥔 bis 👑), Balken bis zum Rekord, Verlauf der Runde und Konfetti bei neuem Rekord
@@ -23,12 +23,14 @@ npm run dev
 
 Dann <http://localhost:5173> öffnen. Für eine fertige Version: `npm run build`.
 
+Beim ersten `npm run dev` werden die Bilder von Wikimedia Commons geladen (dauert ein paar Minuten, siehe [Bilder](#bilder)).
+
 ## Projektstruktur
 
 ```
 public/
   data/          Einträge als JSON (kategorien.json + eine Datei pro Kategorie)
-  bilder/        Bilder zu den Einträgen
+  bilder/        Bilder zu den Einträgen (nicht im Repo, kommen von npm run bilder)
 src/
   services/api.js         lädt die JSON-Dateien mit fetch() (jede nur einmal)
   stores/spielStore.js    Pinia Store: Spiellogik, Punkte, Highscores
@@ -38,6 +40,7 @@ src/
   utils/format.js         Zahlen schön formatieren (2.005.760)
 scripts/
   daten-aktualisieren.mjs holt echte Zahlen von Wikidata/Wikipedia (npm run daten)
+  bilder-laden.mjs        lädt fehlende Bilder von Wikimedia Commons (npm run bilder)
 ```
 
 ## Was aus dem Unterricht verwendet wird
@@ -76,4 +79,15 @@ Die APIs werden nur von diesem Skript gefragt, **einmal**. Danach sind die Daten
 das Spiel liest nur noch die JSON-Dateien, ist dadurch schnell, geht auch offline und
 läuft nicht in die Sperre von Wikimedia, wenn viele gleichzeitig spielen (z. B. eine ganze Klasse).
 
-Bilder: [Wikimedia Commons](https://commons.wikimedia.org) (Link zur Quelle steht bei jedem Eintrag im Feld `quelle`).
+## Bilder
+
+Die Bilder kommen von [Wikimedia Commons](https://commons.wikimedia.org) und liegen **nicht im Repo**.
+Bei jedem Eintrag steht im Feld `quelle` der Link zur Commons-Datei (dort stehen auch Urheber und Lizenz).
+
+```bash
+npm run bilder
+```
+
+lädt alle fehlenden Bilder, verkleinert sie auf höchstens 720 × 900 Pixel und speichert sie als WebP
+in `public/bilder/`. Das läuft automatisch vor `npm run dev` und `npm run build`. Beim ersten Mal dauert es
+ein paar Minuten, danach sind alle Bilder da und es geht sofort.
