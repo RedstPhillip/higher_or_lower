@@ -534,5 +534,341 @@
     "wert": 1950,
     "bild": "bilder/wikipedia/kaugummi.webp",
     "quelle": "https://commons.wikimedia.org/wiki/File:Chewing_gum_stick.jpg"
+  },
+  {
+    "id": "spaghetti",
+    "name": "Spaghetti",
+    "wikipedia": "Spaghetti",
+    "wert": 1634,
+    "bild": "bilder/wikipedia/spaghetti.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Spaghetti_al_Pomodoro.JPG"
+  },
+  {
+    "id": "brezel",
+    "name": "Brezel",
+    "wikipedia": "Brezel",
+    "wert": 5565,
+    "bild": "bilder/wikipedia/brezel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:BrezelnSalz02_(cropped).JPG"
+  },
+  {
+    "id": "croissant",
+    "name": "Croissant",
+    "wikipedia": "Croissant",
+    "wert": 3372,
+    "bild": "bilder/wikipedia/croissant.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Croissant-Petr_Kratochvil.jpg"
+  },
+  {
+    "id": "popcorn",
+    "name": "Popcorn",
+    "wikipedia": "Popcorn",
+    "wert": 1519,
+    "bild": "bilder/wikipedia/popcorn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Popcorn_-_Studio_-_2011.jpg"
+  },
+  {
+    "id": "honig",
+    "name": "Honig",
+    "wikipedia": "Honig",
+    "wert": 3803,
+    "bild": "bilder/wikipedia/honig.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg"
+  },
+  {
+    "id": "kartoffel",
+    "name": "Kartoffel",
+    "wikipedia": "Kartoffel",
+    "wert": 11135,
+    "bild": "bilder/wikipedia/kartoffel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Patates.jpg"
+  },
+  {
+    "id": "tomate",
+    "name": "Tomate",
+    "wikipedia": "Tomate",
+    "wert": 6381,
+    "bild": "bilder/wikipedia/tomate.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg"
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "wikipedia": "Avocado",
+    "wert": 9746,
+    "bild": "bilder/wikipedia/avocado.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG"
+  },
+  {
+    "id": "ananas",
+    "name": "Ananas",
+    "wikipedia": "Ananas",
+    "wert": 4489,
+    "bild": "bilder/wikipedia/ananas.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg"
+  },
+  {
+    "id": "wassermelone",
+    "name": "Wassermelone",
+    "wikipedia": "Wassermelone",
+    "wert": 1578,
+    "bild": "bilder/wikipedia/wassermelone.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg"
+  },
+  {
+    "id": "honigbiene",
+    "name": "Honigbiene",
+    "wikipedia": "Westliche Honigbiene",
+    "wert": 1983,
+    "bild": "bilder/wikipedia/honigbiene.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg"
+  },
+  {
+    "id": "schmetterlinge",
+    "name": "Schmetterlinge",
+    "wikipedia": "Schmetterlinge",
+    "wert": 5099,
+    "bild": "bilder/wikipedia/schmetterlinge.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_(by).jpg"
+  },
+  {
+    "id": "elefanten",
+    "name": "Elefanten",
+    "wikipedia": "Elefanten",
+    "wert": 6963,
+    "bild": "bilder/wikipedia/elefanten.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:African_Bush_Elephant.jpg"
+  },
+  {
+    "id": "loewe",
+    "name": "Löwe",
+    "wikipedia": "Löwe",
+    "wert": 13834,
+    "bild": "bilder/wikipedia/loewe.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  {
+    "id": "einhorn",
+    "name": "Einhorn",
+    "wikipedia": "Einhorn",
+    "wert": 3397,
+    "bild": "bilder/wikipedia/einhorn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Oftheunicorn.jpg"
+  },
+  {
+    "id": "drache",
+    "name": "Drache",
+    "wikipedia": "Drache (Mythologie)",
+    "wert": 3806,
+    "bild": "bilder/wikipedia/drache.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:St_Catherine,_St_George_and_the_Dragon_(M%C3%A4staren_fr%C3%A5n_Kappenberg)_-_Nationalmuseum_-_18337_(brightened),_draken.png"
+  },
+  {
+    "id": "vampir",
+    "name": "Vampir",
+    "wikipedia": "Vampir",
+    "wert": 4592,
+    "bild": "bilder/wikipedia/vampir.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Philip_Burne-Jones_-_The_Vampire.jpg"
+  },
+  {
+    "id": "wikinger",
+    "name": "Wikinger",
+    "wikipedia": "Wikinger",
+    "wert": 9400,
+    "bild": "bilder/wikipedia/wikinger.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Viking_attack_on_Gu%C3%A9rande,_from_a_Saint-Aubin_MS.jpg"
+  },
+  {
+    "id": "ritter",
+    "name": "Ritter",
+    "wikipedia": "Ritter",
+    "wert": 4780,
+    "bild": "bilder/wikipedia/ritter.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Codex_Manesse_Hartmann_von_Aue.jpg"
+  },
+  {
+    "id": "roemisches-reich",
+    "name": "Römisches Reich",
+    "wikipedia": "Römisches Reich",
+    "wert": 27187,
+    "bild": "bilder/wikipedia/roemisches-reich.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Forum_romanum_6k_(5760x2097).jpg"
+  },
+  {
+    "id": "erde",
+    "name": "Erde",
+    "wikipedia": "Erde",
+    "wert": 23313,
+    "bild": "bilder/wikipedia/erde.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Meteosat-12-fci-march-equinox-2025-noon.jpg"
+  },
+  {
+    "id": "saturn",
+    "name": "Saturn",
+    "wikipedia": "Saturn (Planet)",
+    "wert": 13256,
+    "bild": "bilder/wikipedia/saturn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png"
+  },
+  {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "wikipedia": "Jupiter (Planet)",
+    "wert": 16025,
+    "bild": "bilder/wikipedia/jupiter.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Jupiter_OPAL_2024.png"
+  },
+  {
+    "id": "komet",
+    "name": "Komet",
+    "wikipedia": "Komet",
+    "wert": 2994,
+    "bild": "bilder/wikipedia/komet.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg"
+  },
+  {
+    "id": "tornado",
+    "name": "Tornado",
+    "wikipedia": "Tornado",
+    "wert": 5565,
+    "bild": "bilder/wikipedia/tornado.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg"
+  },
+  {
+    "id": "wueste",
+    "name": "Wüste",
+    "wikipedia": "Wüste",
+    "wert": 4573,
+    "bild": "bilder/wikipedia/wueste.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG"
+  },
+  {
+    "id": "regenwald",
+    "name": "Regenwald",
+    "wikipedia": "Regenwald",
+    "wert": 2256,
+    "bild": "bilder/wikipedia/regenwald.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Chiapas_Rainforest_crop.jpg"
+  },
+  {
+    "id": "alpen",
+    "name": "Alpen",
+    "wikipedia": "Alpen",
+    "wert": 16375,
+    "bild": "bilder/wikipedia/alpen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Mastl%C3%A9_Odles_Stevia.jpg"
+  },
+  {
+    "id": "niagarafaelle",
+    "name": "Niagarafälle",
+    "wikipedia": "Niagarafälle",
+    "wert": 4583,
+    "bild": "bilder/wikipedia/niagarafaelle.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg"
+  },
+  {
+    "id": "taj-mahal",
+    "name": "Taj Mahal",
+    "wikipedia": "Taj Mahal",
+    "wert": 18829,
+    "bild": "bilder/wikipedia/taj-mahal.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg"
+  },
+  {
+    "id": "machu-picchu",
+    "name": "Machu Picchu",
+    "wikipedia": "Machu Picchu",
+    "wert": 11131,
+    "bild": "bilder/wikipedia/machu-picchu.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg"
+  },
+  {
+    "id": "burj-khalifa",
+    "name": "Burj Khalifa",
+    "wikipedia": "Burj Khalifa",
+    "wert": 14886,
+    "bild": "bilder/wikipedia/burj-khalifa.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_from_a_ferry,_Dubai.jpg"
+  },
+  {
+    "id": "golden-gate-bridge",
+    "name": "Golden Gate Bridge",
+    "wikipedia": "Golden Gate Bridge",
+    "wert": 6681,
+    "bild": "bilder/wikipedia/golden-gate-bridge.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+  },
+  {
+    "id": "brandenburger-tor",
+    "name": "Brandenburger Tor",
+    "wikipedia": "Brandenburger Tor",
+    "wert": 13683,
+    "bild": "bilder/wikipedia/brandenburger-tor.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Brandenburger_Tor_abends.jpg"
+  },
+  {
+    "id": "schoenbrunn",
+    "name": "Schloss Schönbrunn",
+    "wikipedia": "Schloss Schönbrunn",
+    "wert": 10897,
+    "bild": "bilder/wikipedia/schoenbrunn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG"
+  },
+  {
+    "id": "beethoven",
+    "name": "Beethoven",
+    "wikipedia": "Ludwig van Beethoven",
+    "wert": 30474,
+    "bild": "bilder/wikipedia/beethoven.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler's_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg"
+  },
+  {
+    "id": "sisi",
+    "name": "Kaiserin Sisi",
+    "wikipedia": "Elisabeth von Österreich-Ungarn",
+    "wert": 280399,
+    "bild": "bilder/wikipedia/sisi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Isabel_da_%C3%81ustria_1867.jpg"
+  },
+  {
+    "id": "fahrrad",
+    "name": "Fahrrad",
+    "wikipedia": "Fahrrad",
+    "wert": 2736,
+    "bild": "bilder/wikipedia/fahrrad.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg"
+  },
+  {
+    "id": "flugzeug",
+    "name": "Flugzeug",
+    "wikipedia": "Flugzeug",
+    "wert": 3998,
+    "bild": "bilder/wikipedia/flugzeug.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_777-200_Meulemans.jpg"
+  },
+  {
+    "id": "rakete",
+    "name": "Rakete",
+    "wikipedia": "Rakete",
+    "wert": 1807,
+    "bild": "bilder/wikipedia/rakete.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Soyuz_TMA-9_launch.jpg"
+  },
+  {
+    "id": "zauberwuerfel",
+    "name": "Zauberwürfel",
+    "wikipedia": "Zauberwürfel",
+    "wert": 6336,
+    "bild": "bilder/wikipedia/zauberwuerfel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg"
+  },
+  {
+    "id": "roboter",
+    "name": "Roboter",
+    "wikipedia": "Roboter",
+    "wert": 2143,
+    "bild": "bilder/wikipedia/roboter.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:HONDA_ASIMO.jpg"
   }
 ]
