@@ -502,5 +502,381 @@
     "wert": 804237,
     "bild": "bilder/staedte/krakau.webp",
     "quelle": "https://commons.wikimedia.org/wiki/File:Krakow_Rynek_Glowny_panorama_2.jpg"
+  },
+  {
+    "id": "innsbruck",
+    "name": "Innsbruck",
+    "wikidata": "Q1735",
+    "wert": 132499,
+    "bild": "bilder/staedte/innsbruck.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:B%C3%BCrgerstra%C3%9Fe_26%2B24_(BT0A2830).jpg"
+  },
+  {
+    "id": "klagenfurt",
+    "name": "Klagenfurt",
+    "wikidata": "Q41753",
+    "wert": 101403,
+    "bild": "bilder/staedte/klagenfurt.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Villacher_Vorstadt_Kreuzbergl-Stadtblick_20102015_8306.jpg"
+  },
+  {
+    "id": "st-poelten",
+    "name": "St. Pölten",
+    "wikidata": "Q82500",
+    "wert": 55514,
+    "bild": "bilder/staedte/st-poelten.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:13-04-13-st-poelten-pathausplatz-714.jpg"
+  },
+  {
+    "id": "dresden",
+    "name": "Dresden",
+    "wikidata": "Q1731",
+    "wert": 562764,
+    "bild": "bilder/staedte/dresden.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:DD-Schloss-gp.jpg"
+  },
+  {
+    "id": "leipzig",
+    "name": "Leipzig",
+    "wikidata": "Q2079",
+    "wert": 615932,
+    "bild": "bilder/staedte/leipzig.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Blick_vom_City-Hochhaus_Leipzig_05.jpg"
+  },
+  {
+    "id": "nuernberg",
+    "name": "Nürnberg",
+    "wikidata": "Q2090",
+    "wert": 531159,
+    "bild": "bilder/staedte/nuernberg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Burg_im_Herbst_2013.jpg"
+  },
+  {
+    "id": "hannover",
+    "name": "Hannover",
+    "wikidata": "Q1715",
+    "wert": 522803,
+    "bild": "bilder/staedte/hannover.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Hannover_Blick_Neues_Rathaus_01.jpg"
+  },
+  {
+    "id": "bremen",
+    "name": "Bremen",
+    "wikidata": "Q24879",
+    "wert": 588413,
+    "bild": "bilder/staedte/bremen.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bremen_Rathaus,_Roland_und_Dom-blaue-Stunde-2024-msu-8259-.jpg"
+  },
+  {
+    "id": "basel",
+    "name": "Basel",
+    "wikidata": "Q78",
+    "wert": 176329,
+    "bild": "bilder/staedte/basel.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Basel_-_M%C3%BCnsterpfalz1.jpg"
+  },
+  {
+    "id": "lausanne",
+    "name": "Lausanne",
+    "wikidata": "Q807",
+    "wert": 144873,
+    "bild": "bilder/staedte/lausanne.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pont_Bessi%C3%A8res_and_cathedral_in_Lausanne,_in_2016_(224454209).jpg"
+  },
+  {
+    "id": "luxemburg",
+    "name": "Luxemburg",
+    "wikidata": "Q1842",
+    "wert": 137678,
+    "bild": "bilder/staedte/luxemburg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Luxembourg_City_Night_Wikimedia_Commons.jpg"
+  },
+  {
+    "id": "monaco",
+    "name": "Monaco",
+    "wikidata": "Q235",
+    "wert": 38857,
+    "bild": "bilder/staedte/monaco.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Monaco_Hercule_Harbour_Panorama.jpg"
+  },
+  {
+    "id": "ljubljana",
+    "name": "Ljubljana",
+    "wikidata": "Q437",
+    "wert": 284293,
+    "bild": "bilder/staedte/ljubljana.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Ljubljana_Old_Town,_Slovenia_(Old_Camera)_(33286165680).jpg"
+  },
+  {
+    "id": "zagreb",
+    "name": "Zagreb",
+    "wikidata": "Q1435",
+    "wert": 767131,
+    "bild": "bilder/staedte/zagreb.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Zagreb_(29255640143).jpg"
+  },
+  {
+    "id": "bratislava",
+    "name": "Bratislava",
+    "wikidata": "Q1780",
+    "wert": 480902,
+    "bild": "bilder/staedte/bratislava.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Slovakia_bratislava.jpg"
+  },
+  {
+    "id": "belgrad",
+    "name": "Belgrad",
+    "wikidata": "Q3711",
+    "wert": 1197714,
+    "bild": "bilder/staedte/belgrad.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg"
+  },
+  {
+    "id": "bukarest",
+    "name": "Bukarest",
+    "wikidata": "Q19660",
+    "wert": 1716961,
+    "bild": "bilder/staedte/bukarest.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bucharest_University_Square_(cropped).jpg"
+  },
+  {
+    "id": "sofia",
+    "name": "Sofia",
+    "wikidata": "Q472",
+    "wert": 1213134,
+    "bild": "bilder/staedte/sofia.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Panoramic_view_over_central_Sofia_and_the_Vitosha_Mountain_2017-10-08.jpg"
+  },
+  {
+    "id": "kiew",
+    "name": "Kiew",
+    "wikidata": "Q1899",
+    "wert": 2952301,
+    "bild": "bilder/staedte/kiew.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8,_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg"
+  },
+  {
+    "id": "st-petersburg",
+    "name": "Sankt Petersburg",
+    "wikidata": "Q656",
+    "wert": 5652922,
+    "bild": "bilder/staedte/st-petersburg.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Spb_06-2017_img20_StMichael_Castle_(cropped).jpg"
+  },
+  {
+    "id": "riga",
+    "name": "Riga",
+    "wikidata": "Q1773",
+    "wert": 588911,
+    "bild": "bilder/staedte/riga.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Riga_(33844464828).jpg"
+  },
+  {
+    "id": "tallinn",
+    "name": "Tallinn",
+    "wikidata": "Q1770",
+    "wert": 457572,
+    "bild": "bilder/staedte/tallinn.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Raekoja_plats_at_night.jpg"
+  },
+  {
+    "id": "sevilla",
+    "name": "Sevilla",
+    "wikidata": "Q8717",
+    "wert": 689423,
+    "bild": "bilder/staedte/sevilla.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Sevilla_Cathedral_-_Southeast.jpg"
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia",
+    "wikidata": "Q8818",
+    "wert": 840792,
+    "bild": "bilder/staedte/valencia.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia,_Spain_(29812271043).jpg"
+  },
+  {
+    "id": "porto",
+    "name": "Porto",
+    "wikidata": "Q36433",
+    "wert": 273476,
+    "bild": "bilder/staedte/porto.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Puente_Don_Luis_I,_Oporto,_Portugal,_2012-05-09,_DD_13.JPG"
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "wikidata": "Q23482",
+    "wert": 886040,
+    "bild": "bilder/staedte/marseille.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Notre_Dame_de_la_Garde.jpg"
+  },
+  {
+    "id": "lyon",
+    "name": "Lyon",
+    "wikidata": "Q456",
+    "wert": 519127,
+    "bild": "bilder/staedte/lyon.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Lyon-part-dieu-2023.jpg"
+  },
+  {
+    "id": "nizza",
+    "name": "Nizza",
+    "wikidata": "Q33959",
+    "wert": 357737,
+    "bild": "bilder/staedte/nizza.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Promenade_des_Anglais_Nice_IMG_1255.jpg"
+  },
+  {
+    "id": "manchester",
+    "name": "Manchester",
+    "wikidata": "Q18125",
+    "wert": 547627,
+    "bild": "bilder/staedte/manchester.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Tower_Blocks_over_Knott_Mill,_geograph_6866152_by_David_Dixon.jpg"
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "wikidata": "Q24826",
+    "wert": 513441,
+    "bild": "bilder/staedte/liverpool.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Pier_Head,_Liverpool_-_geograph.org.uk_-_3059094.jpg"
+  },
+  {
+    "id": "washington",
+    "name": "Washington, D.C.",
+    "wikidata": "Q61",
+    "wert": 689545,
+    "bild": "bilder/staedte/washington.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:12-07-13-washington-by-RalfR-08.jpg"
+  },
+  {
+    "id": "boston",
+    "name": "Boston",
+    "wikidata": "Q100",
+    "wert": 675647,
+    "bild": "bilder/staedte/boston.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg"
+  },
+  {
+    "id": "miami",
+    "name": "Miami",
+    "wikidata": "Q8652",
+    "wert": 442241,
+    "bild": "bilder/staedte/miami.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Little_Havana,_Miami,_Florida_2021_-_Welcome.jpg"
+  },
+  {
+    "id": "vancouver",
+    "name": "Vancouver",
+    "wikidata": "Q24639",
+    "wert": 662248,
+    "bild": "bilder/staedte/vancouver.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_Canada.jpg"
+  },
+  {
+    "id": "montreal",
+    "name": "Montreal",
+    "wikidata": "Q340",
+    "wert": 1895211,
+    "bild": "bilder/staedte/montreal.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg"
+  },
+  {
+    "id": "havanna",
+    "name": "Havanna",
+    "wikidata": "Q1563",
+    "wert": 2492618,
+    "bild": "bilder/staedte/havanna.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:DJI_0197_crp_wiki.jpg"
+  },
+  {
+    "id": "lima",
+    "name": "Lima",
+    "wikidata": "Q2868",
+    "wert": 9943800,
+    "bild": "bilder/staedte/lima.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Catedral_Metropolitana_de_Lima_(cropped).jpg"
+  },
+  {
+    "id": "bogota",
+    "name": "Bogotá",
+    "wikidata": "Q2841",
+    "wert": 8034649,
+    "bild": "bilder/staedte/bogota.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Bogota,_Colombia_(36668708290).jpg"
+  },
+  {
+    "id": "santiago",
+    "name": "Santiago de Chile",
+    "wikidata": "Q2887",
+    "wert": 6257516,
+    "bild": "bilder/staedte/santiago.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Palacio_de_La_Moneda_-_miguelreflex.jpg"
+  },
+  {
+    "id": "nairobi",
+    "name": "Nairobi",
+    "wikidata": "Q3870",
+    "wert": 5545000,
+    "bild": "bilder/staedte/nairobi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Nairobi_skyline_from_Gem_Hotel.jpg"
+  },
+  {
+    "id": "marrakesch",
+    "name": "Marrakesch",
+    "wikidata": "Q101625",
+    "wert": 1002697,
+    "bild": "bilder/staedte/marrakesch.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Marrakech,_Morocco_(5421595453)_(5).jpg"
+  },
+  {
+    "id": "abu-dhabi",
+    "name": "Abu Dhabi",
+    "wikidata": "Q1519",
+    "wert": 1570000,
+    "bild": "bilder/staedte/abu-dhabi.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Abu_dhabi_skylines_2014.jpg"
+  },
+  {
+    "id": "doha",
+    "name": "Doha",
+    "wikidata": "Q3861",
+    "wert": 1186023,
+    "bild": "bilder/staedte/doha.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:The_Pearl_Marina_in_Nov_2013.jpg"
+  },
+  {
+    "id": "osaka",
+    "name": "Osaka",
+    "wikidata": "Q35765",
+    "wert": 2751862,
+    "bild": "bilder/staedte/osaka.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_03bs3200.jpg"
+  },
+  {
+    "id": "kyoto",
+    "name": "Kyōto",
+    "wikidata": "Q34600",
+    "wert": 1463723,
+    "bild": "bilder/staedte/kyoto.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-02.jpg"
+  },
+  {
+    "id": "taipeh",
+    "name": "Taipeh",
+    "wikidata": "Q1867",
+    "wert": 2429429,
+    "bild": "bilder/staedte/taipeh.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg"
+  },
+  {
+    "id": "auckland",
+    "name": "Auckland",
+    "wikidata": "Q37100",
+    "wert": 1470100,
+    "bild": "bilder/staedte/auckland.webp",
+    "quelle": "https://commons.wikimedia.org/wiki/File:Auckland_skyline_-_May_2024_(2).jpg"
   }
 ]
