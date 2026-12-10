@@ -114,7 +114,7 @@ onUnmounted(() => window.removeEventListener('keydown', tasteGedrueckt))
     <section v-if="store.verlauf.length > 1" class="lauf">
       <h2>Dein Lauf</h2>
       <ol>
-        <li v-for="(item, index) in store.verlauf" :key="item.id">
+        <li v-for="(item, index) in store.verlauf" :key="index">
           <img :src="item.bild" :alt="item.name" />
           <span class="nr">{{ index + 1 }}</span>
           <div>
