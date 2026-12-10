@@ -1,16 +1,17 @@
 :root {
-  --bg: #0b0b12;
-  --bg-hell: #15151f;
-  --text: #f6f3ec;
-  --text-leise: rgba(246, 243, 236, 0.66);
-  --linie: rgba(255, 255, 255, 0.12);
-  --glas: rgba(255, 255, 255, 0.08);
-  --gelb: #ffd23f;
-  --gruen: #2ee59d;
-  --rot: #ff5470;
+  /* neutrales Dunkelgrau statt Blau-Schwarz, Farben etwas weniger grell */
+  --bg: #121315;
+  --bg-hell: #1b1c1f;
+  --text: #f2f1ee;
+  --text-leise: rgba(242, 241, 238, 0.62);
+  --linie: rgba(255, 255, 255, 0.1);
+  --glas: #1f2023; /* jetzt eine feste Fläche statt durchsichtigem Glas */
+  --gelb: #ffc83d;
+  --gruen: #3fc981;
+  --rot: #f2594b;
 
-  --schrift-titel: 'Bricolage Grotesque', system-ui, sans-serif;
-  --schrift: 'DM Sans', system-ui, sans-serif;
+  --schrift-titel: 'Onest', system-ui, sans-serif;
+  --schrift: 'Onest', system-ui, sans-serif;
 
   color-scheme: dark;
 }
@@ -42,19 +43,9 @@ h3 {
   font-family: var(--schrift-titel);
   margin: 0;
   line-height: 1;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.035em;
 }
 
-/* leichte Filmkörnung über allem, wirkt weniger "flach" */
-body::after {
-  content: '';
-  position: fixed;
-  inset: 0;
-  z-index: 1000;
-  pointer-events: none;
-  opacity: 0.06;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
 
 a {
   color: inherit;
@@ -74,18 +65,17 @@ button {
   justify-content: center;
   gap: 0.5em;
   padding: 0.85em 1.6em;
-  border-radius: 999px;
-  border: 1.5px solid var(--linie);
+  border-radius: 10px;
+  border: 1px solid var(--linie);
   background: var(--glas);
-  backdrop-filter: blur(10px);
-  font-weight: 700;
+  font-weight: 600;
   transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
 }
 
 .btn:hover {
-  transform: translateY(-2px);
-  background: rgba(255, 255, 255, 0.16);
-  border-color: rgba(255, 255, 255, 0.3);
+  transform: none;
+  background: #2a2b2f;
+  border-color: rgba(255, 255, 255, 0.18);
 }
 
 .btn:active {
@@ -109,7 +99,7 @@ button {
   height: 42px;
   border-radius: 50%;
   border: 3px solid var(--linie);
-  border-top-color: var(--gelb);
+  border-top-color: var(--text);
   animation: drehen 0.8s linear infinite;
 }
 
@@ -136,4 +126,84 @@ button {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* ------------------------------------------------------------------
+   Spiel und Ergebnisseite behalten den ursprünglichen Look
+   (alte Farben, Schriften, Glas-Buttons und Körnung)
+   ------------------------------------------------------------------ */
+.spiel,
+.ergebnis {
+  --bg: #0b0b12;
+  --bg-hell: #15151f;
+  --text: #f6f3ec;
+  --text-leise: rgba(246, 243, 236, 0.66);
+  --linie: rgba(255, 255, 255, 0.12);
+  --glas: rgba(255, 255, 255, 0.08);
+  --gelb: #ffd23f;
+  --gruen: #2ee59d;
+  --rot: #ff5470;
+
+  --schrift-titel: 'Bricolage Grotesque', system-ui, sans-serif;
+  --schrift: 'DM Sans', system-ui, sans-serif;
+
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--schrift);
+}
+
+.spiel :is(h1, h2, h3),
+.ergebnis :is(h1, h2, h3) {
+  letter-spacing: -0.02em;
+}
+
+body:has(.spiel, .ergebnis) {
+  background: #0b0b12;
+}
+
+/* Filmkörnung */
+body:has(.spiel, .ergebnis)::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.spiel .btn,
+.ergebnis .btn {
+  padding: 0.85em 1.6em;
+  border-radius: 999px;
+  border: 1.5px solid var(--linie);
+  background: var(--glas);
+  backdrop-filter: blur(10px);
+  font-weight: 700;
+}
+.spiel .btn:hover,
+.ergebnis .btn:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+.spiel .btn:active,
+.ergebnis .btn:active {
+  transform: translateY(0) scale(0.97);
+}
+.spiel .btn-primaer,
+.ergebnis .btn-primaer {
+  background: var(--text);
+  color: var(--bg);
+  border-color: var(--text);
+}
+.spiel .btn-primaer:hover,
+.ergebnis .btn-primaer:hover {
+  background: #fff;
+  border-color: #fff;
+}
+.spiel .spinner {
+  width: 42px;
+  height: 42px;
+  border-top-color: var(--gelb);
 }

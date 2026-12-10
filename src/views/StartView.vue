@@ -34,11 +34,8 @@ function spielen(kategorie) {
 
 <template>
   <main class="start">
-    <div class="blob blob-gruen"></div>
-    <div class="blob blob-rot"></div>
-
     <header class="hero">
-      <!-- zwei schwebende Beispiel-Karten (nur Deko, nur auf großen Bildschirmen) -->
+      <!-- zwei Beispiel-Karten (nur Deko, nur auf großen Bildschirmen) -->
       <div class="vorschau vorschau-links" aria-hidden="true">
         <img :src="basis + 'bilder/staedte/london.webp'" alt="" />
         <b>London</b>
@@ -84,7 +81,7 @@ function spielen(kategorie) {
           <img :src="kategorie.cover" :alt="kategorie.titel" />
           <div class="karte-inhalt">
             <span v-if="store.highscores[kategorie.id]" class="rekord">
-              🏆 {{ store.highscores[kategorie.id] }}
+              Rekord {{ store.highscores[kategorie.id] }}
             </span>
             <h2>{{ kategorie.titel }}</h2>
             <p>{{ kategorie.beschreibung }}</p>
@@ -118,50 +115,21 @@ function spielen(kategorie) {
   overflow-x: clip;
 }
 
-/* weiche Farbflecken im Hintergrund */
-.blob {
-  position: absolute;
-  width: 520px;
-  height: 520px;
-  border-radius: 50%;
-  filter: blur(120px);
-  opacity: 0.22;
-  z-index: -1;
-  animation: schweben 14s ease-in-out infinite alternate;
-}
-.blob-gruen {
-  background: var(--gruen);
-  top: -200px;
-  left: -160px;
-}
-.blob-rot {
-  background: var(--rot);
-  top: 120px;
-  right: -220px;
-  animation-delay: -7s;
-}
-@keyframes schweben {
-  to {
-    transform: translate(80px, 60px) scale(1.15);
-  }
-}
-
 .hero {
   position: relative;
   text-align: center;
   margin-bottom: clamp(32px, 7vh, 72px);
 }
 
-/* Deko-Karten links und rechts vom Titel */
+/* Beispiel-Karten links und rechts vom Titel (ruhig, ohne Wackeln) */
 .vorschau {
   position: absolute;
-  top: 150px;
+  top: 130px;
   display: none;
-  width: 140px;
-  height: 176px;
-  border-radius: 20px;
+  width: 136px;
+  height: 172px;
+  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 30px 60px -20px rgba(0, 0, 0, 0.9);
   border: 1px solid var(--linie);
 }
 .vorschau img {
@@ -170,38 +138,30 @@ function spielen(kategorie) {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.6);
+  filter: brightness(0.55);
 }
 .vorschau b,
 .vorschau span {
   position: relative;
   display: block;
   text-align: center;
-  font-family: var(--schrift-titel);
 }
 .vorschau b {
-  margin-top: 56px;
-  font-size: 1.2rem;
+  margin-top: 58px;
+  font-size: 1.1rem;
 }
 .vorschau span {
-  font-size: 1.6rem;
+  font-size: 1.5rem;
   font-weight: 800;
   color: var(--gelb);
 }
 .vorschau-links {
   left: 0;
-  rotate: -9deg;
-  animation: wippen 6s ease-in-out infinite;
+  rotate: -5deg;
 }
 .vorschau-rechts {
   right: 0;
-  rotate: 8deg;
-  animation: wippen 6s -3s ease-in-out infinite;
-}
-@keyframes wippen {
-  50% {
-    translate: 0 -14px;
-  }
+  rotate: 4deg;
 }
 
 @media (min-width: 1150px) {
@@ -211,14 +171,9 @@ function spielen(kategorie) {
 }
 
 .label {
-  display: inline-block;
-  margin: 0 0 20px;
-  padding: 6px 14px;
-  border: 1px solid var(--linie);
-  border-radius: 999px;
-  font-size: 0.8rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  margin: 0 0 18px;
+  font-size: 0.9rem;
+  font-weight: 500;
   color: var(--text-leise);
 }
 
@@ -227,45 +182,33 @@ function spielen(kategorie) {
   flex-wrap: wrap;
   justify-content: center;
   align-items: baseline;
-  gap: 0 0.3em;
+  gap: 0 0.28em;
   font-size: clamp(3rem, 10vw, 7.5rem);
-  font-weight: 800;
+  font-weight: 900;
+  letter-spacing: -0.05em;
 }
 
 .wort {
   display: inline-flex;
   align-items: center;
-  gap: 0.12em;
+  gap: 0.1em;
 }
 
 .leise {
-  font-weight: 500;
-  font-style: italic;
+  font-weight: 400;
   color: var(--text-leise);
-  font-size: 0.6em;
+  font-size: 0.55em;
+  letter-spacing: -0.02em;
 }
 
 .pfeil {
-  font-size: 0.45em;
-  display: inline-block;
+  font-size: 0.4em;
 }
 .hoch {
   color: var(--gruen);
-  animation: hoch 1.6s ease-in-out infinite;
 }
 .runter {
   color: var(--rot);
-  animation: runter 1.6s ease-in-out infinite;
-}
-@keyframes hoch {
-  50% {
-    transform: translateY(-14px);
-  }
-}
-@keyframes runter {
-  50% {
-    transform: translateY(14px);
-  }
 }
 
 .untertitel {
@@ -298,16 +241,12 @@ function spielen(kategorie) {
 }
 
 .skeleton {
-  background: linear-gradient(100deg, var(--bg-hell) 30%, #22222e 50%, var(--bg-hell) 70%);
-  background-size: 300% 100%;
-  animation: schimmern 1.4s linear infinite;
+  background: var(--bg-hell);
+  animation: schimmern 1.1s ease-in-out infinite alternate;
 }
 @keyframes schimmern {
-  from {
-    background-position: 100% 0;
-  }
   to {
-    background-position: 0 0;
+    background: #25262a;
   }
 }
 
@@ -326,12 +265,11 @@ function spielen(kategorie) {
   aspect-ratio: 3 / 4;
   padding: 0;
   border: none;
-  border-radius: 24px;
+  border-radius: 16px;
   overflow: hidden;
   background: var(--bg-hell);
   text-align: left;
-  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.8);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.25s ease;
   animation: auftauchen 0.6s var(--verzoegerung) both cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
@@ -353,8 +291,7 @@ function spielen(kategorie) {
 
 .karte:hover,
 .karte:focus-visible {
-  transform: translateY(-8px) rotate(-0.6deg);
-  box-shadow: 0 30px 60px -20px var(--farbe);
+  transform: translateY(-4px);
   outline: none;
 }
 .karte:hover::after,
@@ -371,7 +308,7 @@ function spielen(kategorie) {
   transition: transform 0.6s ease;
 }
 .karte:hover img {
-  transform: scale(1.08);
+  transform: scale(1.05);
 }
 
 .karte-inhalt {
@@ -381,7 +318,7 @@ function spielen(kategorie) {
   flex-direction: column;
   justify-content: flex-end;
   padding: 22px;
-  background: linear-gradient(to top, rgba(8, 8, 14, 0.95) 10%, rgba(8, 8, 14, 0.1) 60%);
+  background: linear-gradient(to top, rgba(12, 12, 14, 0.92) 12%, rgba(12, 12, 14, 0.1) 62%);
 }
 
 .karte h2 {
@@ -405,27 +342,24 @@ function spielen(kategorie) {
   top: 16px;
   right: 16px;
   padding: 6px 12px;
-  border-radius: 999px;
-  background: rgba(0, 0, 0, 0.55);
-  backdrop-filter: blur(8px);
-  font-weight: 700;
-  font-size: 0.9rem;
+  border-radius: 8px;
+  background: rgba(12, 12, 14, 0.8);
+  font-weight: 600;
+  font-size: 0.85rem;
 }
 
 .anleitung {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
+  gap: 0 32px;
   margin-top: 48px;
 }
 .anleitung div {
   display: flex;
-  align-items: center;
-  gap: 14px;
-  padding: 18px 20px;
-  border: 1px solid var(--linie);
-  border-radius: 18px;
-  background: var(--glas);
+  align-items: baseline;
+  gap: 12px;
+  padding: 16px 0;
+  border-top: 1px solid var(--linie);
   color: var(--text-leise);
 }
 .anleitung strong {
@@ -433,14 +367,8 @@ function spielen(kategorie) {
 }
 .anleitung span {
   flex: none;
-  display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: var(--text);
-  color: var(--bg);
-  font-family: var(--schrift-titel);
+  font-size: 0.85rem;
+  color: var(--gelb);
   font-weight: 800;
 }
 
@@ -454,7 +382,8 @@ footer {
 kbd {
   padding: 2px 7px;
   border: 1px solid var(--linie);
-  border-radius: 6px;
+  border-radius: 5px;
+  border-bottom-width: 2px;
   background: var(--glas);
   font-family: inherit;
 }
