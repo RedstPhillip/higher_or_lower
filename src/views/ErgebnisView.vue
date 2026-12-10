@@ -48,7 +48,8 @@ const konfetti = Array.from({ length: 40 }, (_, i) => ({
 }))
 
 function nochmal() {
-  router.push({ name: 'spiel', params: { kategorie: store.kategorie.id } })
+  // replace: mit dem Zurück-Button soll man nicht auf ein altes Ergebnis kommen
+  router.replace({ name: 'spiel', params: { kategorie: store.kategorie.id } })
 }
 
 function tasteGedrueckt(event) {
