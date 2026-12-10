@@ -211,12 +211,7 @@ onUnmounted(() => window.removeEventListener('keydown', tasteGedrueckt))
   background: var(--gelb);
   color: var(--bg);
   border-color: var(--gelb);
-  animation: glitzern 1.2s ease-in-out infinite alternate;
-}
-@keyframes glitzern {
-  to {
-    box-shadow: 0 0 30px var(--gelb);
-  }
+  box-shadow: 0 0 14px rgba(255, 210, 63, 0.35); /* leichtes, ruhiges Leuchten */
 }
 
 /* Balken: wie nah am Rekord */
@@ -260,15 +255,6 @@ onUnmounted(() => window.removeEventListener('keydown', tasteGedrueckt))
   display: inline-block;
   font-size: 1.6rem;
   vertical-align: middle;
-  animation: huepfen 1s 1.2s ease both;
-}
-@keyframes huepfen {
-  from {
-    transform: scale(0);
-  }
-  60% {
-    transform: scale(1.4);
-  }
 }
 
 .spruch {
