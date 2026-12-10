@@ -52,6 +52,8 @@ function nochmal() {
 }
 
 function tasteGedrueckt(event) {
+  // ist ein Button oder Link fokussiert, macht Enter schon dessen Aktion
+  if (event.target.closest('a, button')) return
   if (event.key === 'Enter') nochmal()
 }
 
