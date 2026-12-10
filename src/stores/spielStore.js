@@ -22,8 +22,16 @@ export const useSpielStore = defineStore('spiel', () => {
   const verlauf = ref([]) // alle Items, die man in dieser Runde gesehen hat
 
   // --- Highscores bleiben im LocalStorage gespeichert ---
-  const gespeichert = localStorage.getItem('highscores')
-  const highscores = ref(gespeichert ? JSON.parse(gespeichert) : {})
+  const highscores = ref(ladeHighscores())
+
+  // kaputter oder gesperrter LocalStorage soll das Spiel nicht abstürzen lassen
+  function ladeHighscores() {
+    try {
+      return JSON.parse(localStorage.getItem('highscores')) || {}
+    } catch {
+      return {}
+    }
+  }
 
   function starten(neueKategorie, items) {
     kategorie.value = neueKategorie
@@ -66,7 +74,11 @@ export const useSpielStore = defineStore('spiel', () => {
     if (punkte.value <= alterRekord) return false
 
     highscores.value[id] = punkte.value
-    localStorage.setItem('highscores', JSON.stringify(highscores.value))
+    try {
+      localStorage.setItem('highscores', JSON.stringify(highscores.value))
+    } catch {
+      // z. B. im privaten Modus: Rekord gilt dann nur bis zum Neuladen
+    }
     return true
   }
 
