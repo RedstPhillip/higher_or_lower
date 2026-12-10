@@ -26,7 +26,7 @@ const rang = computed(() => raenge.filter((r) => store.punkte >= r.ab).at(-1))
 
 // wie weit ist man vom Rekord entfernt? (0 bis 100 %)
 const fortschritt = computed(() =>
-  rekord.value === 0 ? 100 : Math.min((store.punkte / rekord.value) * 100, 100)
+  rekord.value === 0 ? 0 : Math.min((store.punkte / rekord.value) * 100, 100)
 )
 
 const spruch = computed(() => {
