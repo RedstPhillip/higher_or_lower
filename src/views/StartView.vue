@@ -42,7 +42,7 @@ function spielen(kategorie) {
       <div class="vorschau vorschau-links" aria-hidden="true">
         <img :src="basis + 'bilder/staedte/london.webp'" alt="" />
         <b>London</b>
-        <span>8.866.000</span>
+        <span>8.799.728</span>
       </div>
       <div class="vorschau vorschau-rechts" aria-hidden="true">
         <img :src="basis + 'bilder/staedte/tokio.webp'" alt="" />
@@ -101,7 +101,7 @@ function spielen(kategorie) {
     </section>
 
     <footer>
-      Tipp: Im Spiel geht's auch mit <kbd>↑</kbd> und <kbd>↓</kbd> · Zahlen sind Mock-Daten ·
+      Tipp: Im Spiel geht's auch mit <kbd>↑</kbd> und <kbd>↓</kbd> · Zahlen: Wikidata &amp; Wikipedia ·
       Bilder: Wikimedia Commons
     </footer>
   </main>
