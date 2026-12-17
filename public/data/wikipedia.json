@@ -2,197 +2,225 @@
   {
     "id": "wetter",
     "name": "Wetter",
-    "wert": 2240000,
-    "bild": "bilder/suchanfragen/wetter.webp",
+    "wikipedia": "Wetter",
+    "wert": 1572,
+    "bild": "bilder/wikipedia/wetter.webp",
     "quelle": "https://en.wikipedia.org/wiki/Weather"
   },
   {
     "id": "pizza",
     "name": "Pizza",
-    "wert": 301000,
-    "bild": "bilder/suchanfragen/pizza.webp",
+    "wikipedia": "Pizza",
+    "wert": 17860,
+    "bild": "bilder/wikipedia/pizza.webp",
     "quelle": "https://en.wikipedia.org/wiki/Pizza"
   },
   {
     "id": "sushi",
     "name": "Sushi",
-    "wert": 135000,
-    "bild": "bilder/suchanfragen/sushi.webp",
+    "wikipedia": "Sushi",
+    "wert": 7572,
+    "bild": "bilder/wikipedia/sushi.webp",
     "quelle": "https://en.wikipedia.org/wiki/Sushi"
   },
   {
     "id": "doener",
     "name": "Döner",
-    "wert": 90500,
-    "bild": "bilder/suchanfragen/doener.webp",
+    "wikipedia": "Döner Kebab",
+    "wert": 9397,
+    "bild": "bilder/wikipedia/doener.webp",
     "quelle": "https://en.wikipedia.org/wiki/Doner_kebab"
   },
   {
     "id": "kaffee",
     "name": "Kaffee",
-    "wert": 74000,
-    "bild": "bilder/suchanfragen/kaffee.webp",
+    "wikipedia": "Kaffee",
+    "wert": 22085,
+    "bild": "bilder/wikipedia/kaffee.webp",
     "quelle": "https://en.wikipedia.org/wiki/Coffee"
   },
   {
     "id": "bier",
     "name": "Bier",
-    "wert": 60500,
-    "bild": "bilder/suchanfragen/bier.webp",
+    "wikipedia": "Bier",
+    "wert": 4817,
+    "bild": "bilder/wikipedia/bier.webp",
     "quelle": "https://en.wikipedia.org/wiki/Beer"
   },
   {
     "id": "hund",
     "name": "Hund",
-    "wert": 110000,
-    "bild": "bilder/suchanfragen/hund.webp",
+    "wikipedia": "Haushund",
+    "wert": 10845,
+    "bild": "bilder/wikipedia/hund.webp",
     "quelle": "https://en.wikipedia.org/wiki/Dog"
   },
   {
     "id": "fussball",
     "name": "Fußball",
-    "wert": 246000,
-    "bild": "bilder/suchanfragen/fussball.webp",
+    "wikipedia": "Fußball",
+    "wert": 13667,
+    "bild": "bilder/wikipedia/fussball.webp",
     "quelle": "https://en.wikipedia.org/wiki/Ball_(association_football)"
   },
   {
     "id": "schach",
     "name": "Schach",
-    "wert": 49500,
-    "bild": "bilder/suchanfragen/schach.webp",
+    "wikipedia": "Schach",
+    "wert": 16299,
+    "bild": "bilder/wikipedia/schach.webp",
     "quelle": "https://en.wikipedia.org/wiki/Chess"
   },
   {
     "id": "christbaum",
     "name": "Christbaum",
-    "wert": 40500,
-    "bild": "bilder/suchanfragen/christbaum.webp",
+    "wikipedia": "Weihnachtsbaum",
+    "wert": 9295,
+    "bild": "bilder/wikipedia/christbaum.webp",
     "quelle": "https://en.wikipedia.org/wiki/Christmas_tree"
   },
   {
     "id": "mond",
     "name": "Mond",
-    "wert": 33100,
-    "bild": "bilder/suchanfragen/mond.webp",
+    "wikipedia": "Mond",
+    "wert": 17622,
+    "bild": "bilder/wikipedia/mond.webp",
     "quelle": "https://en.wikipedia.org/wiki/Moon"
   },
   {
     "id": "eiffelturm",
     "name": "Eiffelturm",
-    "wert": 27100,
-    "bild": "bilder/suchanfragen/eiffelturm.webp",
+    "wikipedia": "Eiffelturm",
+    "wert": 20519,
+    "bild": "bilder/wikipedia/eiffelturm.webp",
     "quelle": "https://en.wikipedia.org/wiki/Eiffel_Tower"
   },
   {
     "id": "achterbahn",
     "name": "Achterbahn",
-    "wert": 14800,
-    "bild": "bilder/suchanfragen/achterbahn.webp",
+    "wikipedia": "Achterbahn",
+    "wert": 1272,
+    "bild": "bilder/wikipedia/achterbahn.webp",
     "quelle": "https://en.wikipedia.org/wiki/Roller_coaster"
   },
   {
     "id": "sauna",
     "name": "Sauna",
-    "wert": 165000,
-    "bild": "bilder/suchanfragen/sauna.webp",
+    "wikipedia": "Sauna",
+    "wert": 3297,
+    "bild": "bilder/wikipedia/sauna.webp",
     "quelle": "https://en.wikipedia.org/wiki/Sauna"
   },
   {
     "id": "heissluftballon",
     "name": "Heißluftballon",
-    "wert": 12100,
-    "bild": "bilder/suchanfragen/heissluftballon.webp",
+    "wikipedia": "Heißluftballon",
+    "wert": 1420,
+    "bild": "bilder/wikipedia/heissluftballon.webp",
     "quelle": "https://en.wikipedia.org/wiki/Hot_air_balloon"
   },
   {
     "id": "pyramiden",
     "name": "Pyramiden von Gizeh",
-    "wert": 22200,
-    "bild": "bilder/suchanfragen/pyramiden.webp",
+    "wikipedia": "Pyramiden von Gizeh",
+    "wert": 13493,
+    "bild": "bilder/wikipedia/pyramiden.webp",
     "quelle": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
   },
   {
     "id": "schnitzel",
     "name": "Wiener Schnitzel",
-    "wert": 55800,
-    "bild": "bilder/suchanfragen/schnitzel.webp",
+    "wikipedia": "Wiener Schnitzel",
+    "wert": 4139,
+    "bild": "bilder/wikipedia/schnitzel.webp",
     "quelle": "https://en.wikipedia.org/wiki/Wiener_schnitzel"
   },
   {
     "id": "mozart",
     "name": "Mozart",
-    "wert": 44900,
-    "bild": "bilder/suchanfragen/mozart.webp",
+    "wikipedia": "Wolfgang Amadeus Mozart",
+    "wert": 38714,
+    "bild": "bilder/wikipedia/mozart.webp",
     "quelle": "https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
   },
   {
     "id": "tennis",
     "name": "Tennis",
-    "wert": 81000,
-    "bild": "bilder/suchanfragen/tennis.webp",
+    "wikipedia": "Tennis",
+    "wert": 4014,
+    "bild": "bilder/wikipedia/tennis.webp",
     "quelle": "https://en.wikipedia.org/wiki/Tennis_ball"
   },
   {
     "id": "sonnenfinsternis",
     "name": "Sonnenfinsternis",
-    "wert": 201000,
-    "bild": "bilder/suchanfragen/sonnenfinsternis.webp",
+    "wikipedia": "Sonnenfinsternis",
+    "wert": 2646,
+    "bild": "bilder/wikipedia/sonnenfinsternis.webp",
     "quelle": "https://en.wikipedia.org/wiki/Solar_eclipse"
   },
   {
     "id": "polarlicht",
     "name": "Polarlicht",
-    "wert": 368000,
-    "bild": "bilder/suchanfragen/polarlicht.webp",
+    "wikipedia": "Polarlicht",
+    "wert": 8961,
+    "bild": "bilder/wikipedia/polarlicht.webp",
     "quelle": "https://en.wikipedia.org/wiki/Aurora"
   },
   {
     "id": "schwimmbad",
     "name": "Schwimmbad",
-    "wert": 27800,
-    "bild": "bilder/suchanfragen/schwimmbad.webp",
+    "wikipedia": "Schwimmbad",
+    "wert": 441,
+    "bild": "bilder/wikipedia/schwimmbad.webp",
     "quelle": "https://en.wikipedia.org/wiki/Swimming_pool"
   },
   {
     "id": "eis",
     "name": "Eis",
-    "wert": 88000,
-    "bild": "bilder/suchanfragen/eis.webp",
+    "wikipedia": "Speiseeis",
+    "wert": 2021,
+    "bild": "bilder/wikipedia/eis.webp",
     "quelle": "https://en.wikipedia.org/wiki/Ice_cream"
   },
   {
     "id": "lasagne",
     "name": "Lasagne",
-    "wert": 40000,
-    "bild": "bilder/suchanfragen/lasagne.webp",
+    "wikipedia": "Lasagne",
+    "wert": 2253,
+    "bild": "bilder/wikipedia/lasagne.webp",
     "quelle": "https://en.wikipedia.org/wiki/Lasagna"
   },
   {
     "id": "vulkan",
     "name": "Vulkan",
-    "wert": 18100,
-    "bild": "bilder/suchanfragen/vulkan.webp",
+    "wikipedia": "Vulkan",
+    "wert": 4910,
+    "bild": "bilder/wikipedia/vulkan.webp",
     "quelle": "https://en.wikipedia.org/wiki/Volcano"
   },
   {
     "id": "hamster",
     "name": "Hamster",
-    "wert": 27000,
-    "bild": "bilder/suchanfragen/hamster.webp",
+    "wikipedia": "Hamster",
+    "wert": 5015,
+    "bild": "bilder/wikipedia/hamster.webp",
     "quelle": "https://en.wikipedia.org/wiki/Golden_hamster"
   },
   {
     "id": "palatschinken",
     "name": "Palatschinken",
-    "wert": 33000,
-    "bild": "bilder/suchanfragen/palatschinken.webp",
+    "wikipedia": "Palatschinke",
+    "wert": 5061,
+    "bild": "bilder/wikipedia/palatschinken.webp",
     "quelle": "https://en.wikipedia.org/wiki/Pancake"
   },
   {
     "id": "snowboard",
     "name": "Snowboard",
-    "wert": 9900,
-    "bild": "bilder/suchanfragen/snowboard.webp",
+    "wikipedia": "Snowboard",
+    "wert": 901,
+    "bild": "bilder/wikipedia/snowboard.webp",
     "quelle": "https://en.wikipedia.org/wiki/Snowboarding"
   }
 ]

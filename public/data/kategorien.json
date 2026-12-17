@@ -43,16 +43,17 @@
     "cover": "bilder/tiere/tiger.webp"
   },
   {
-    "id": "suchanfragen",
-    "titel": "Suchanfragen",
-    "beschreibung": "Was wird öfter gegoogelt?",
-    "verb": "wird",
-    "einheit": "mal im Monat gesucht",
-    "frageVor": "wird",
-    "frageNach": "gesucht als",
-    "mehr": "Öfter",
-    "weniger": "Seltener",
+    "id": "wikipedia",
+    "titel": "Wikipedia",
+    "beschreibung": "Welcher Artikel wird öfter aufgerufen?",
+    "verb": "hat",
+    "einheit": "Aufrufe in 30 Tagen",
+    "frageVor": "hat",
+    "frageNach": "Aufrufe als",
+    "mehr": "Mehr",
+    "weniger": "Weniger",
     "farbe": "#ff7ab6",
-    "cover": "bilder/suchanfragen/polarlicht.webp"
+    "cover": "bilder/wikipedia/polarlicht.webp",
+    "datenquelle": "wikipedia"
   }
 ]
