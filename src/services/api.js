@@ -1,19 +1,24 @@
-// Alle Daten kommen (noch) aus Mock-Dateien in /public/data.
-// Später können hier einfach die URLs auf eine echte API umgestellt werden.
+// Alle Daten kommen aus den JSON-Dateien in /public/data.
+// Die Zahlen darin sind echt: sie wurden einmal mit "npm run daten" von
+// Wikidata und Wikipedia geholt (siehe scripts/daten-aktualisieren.mjs).
+// Das Spiel selbst fragt keine fremde API, es ist also schnell und geht auch offline.
 
 const BASIS = import.meta.env.BASE_URL
 
-// kleine Pause, damit man den Lade-Zustand auch bei Mock-Daten sieht
-const warte = (ms) => new Promise((resolve) => setTimeout(resolve, ms))
+// jede Datei nur einmal laden, danach kommt sie aus dem Speicher
+const cache = new Map()
 
 async function ladeJson(pfad) {
-  await warte(350)
-  const response = await fetch(BASIS + pfad)
-
-  if (!response.ok) {
-    throw new Error(`Server-Fehler: ${response.status}`)
+  if (!cache.has(pfad)) {
+    const anfrage = fetch(BASIS + pfad).then((response) => {
+      if (!response.ok) throw new Error(`Server-Fehler: ${response.status}`)
+      return response.json()
+    })
+    // bei einem Fehler nicht merken, damit "Nochmal versuchen" wirklich neu lädt
+    anfrage.catch(() => cache.delete(pfad))
+    cache.set(pfad, anfrage)
   }
-  return response.json()
+  return cache.get(pfad)
 }
 
 // Bildpfade vollständig machen (z. B. "bilder/tiere/orca.webp" -> "/bilder/tiere/orca.webp")
