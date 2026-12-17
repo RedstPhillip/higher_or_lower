@@ -2,90 +2,103 @@
   {
     "id": "wien",
     "name": "Wien",
-    "wert": 2005760,
+    "wikidata": "Q1741",
+    "wert": 2028289,
     "bild": "bilder/staedte/wien.webp",
     "quelle": "https://en.wikipedia.org/wiki/St._Stephen%27s_Cathedral,_Vienna"
   },
   {
     "id": "graz",
     "name": "Graz",
-    "wert": 305314,
+    "wikidata": "Q13298",
+    "wert": 306971,
     "bild": "bilder/staedte/graz.webp",
     "quelle": "https://en.wikipedia.org/wiki/Graz"
   },
   {
     "id": "salzburg",
     "name": "Salzburg",
-    "wert": 157652,
+    "wikidata": "Q34713",
+    "wert": 155021,
     "bild": "bilder/staedte/salzburg.webp",
     "quelle": "https://en.wikipedia.org/wiki/Salzburg"
   },
   {
     "id": "linz",
     "name": "Linz",
-    "wert": 211000,
+    "wikidata": "Q41329",
+    "wert": 211944,
     "bild": "bilder/staedte/linz.webp",
     "quelle": "https://en.wikipedia.org/wiki/Linz"
   },
   {
     "id": "berlin",
     "name": "Berlin",
-    "wert": 3878100,
+    "wikidata": "Q64",
+    "wert": 3700577,
     "bild": "bilder/staedte/berlin.webp",
     "quelle": "https://en.wikipedia.org/wiki/Berlin"
   },
   {
     "id": "hamburg",
     "name": "Hamburg",
-    "wert": 1891810,
+    "wikidata": "Q1055",
+    "wert": 1869473,
     "bild": "bilder/staedte/hamburg.webp",
     "quelle": "https://en.wikipedia.org/wiki/Hamburg"
   },
   {
     "id": "muenchen",
     "name": "München",
-    "wert": 1510378,
+    "wikidata": "Q1726",
+    "wert": 1505036,
     "bild": "bilder/staedte/muenchen.webp",
     "quelle": "https://en.wikipedia.org/wiki/Munich"
   },
   {
     "id": "paris",
     "name": "Paris",
-    "wert": 2102650,
+    "wikidata": "Q90",
+    "wert": 2103778,
     "bild": "bilder/staedte/paris.webp",
     "quelle": "https://en.wikipedia.org/wiki/Paris"
   },
   {
     "id": "london",
     "name": "London",
-    "wert": 8866000,
+    "wikidata": "Q84",
+    "wert": 8799728,
     "bild": "bilder/staedte/london.webp",
     "quelle": "https://en.wikipedia.org/wiki/London"
   },
   {
     "id": "rom",
     "name": "Rom",
-    "wert": 2748109,
+    "wikidata": "Q220",
+    "wert": 2743851,
     "bild": "bilder/staedte/rom.webp",
     "quelle": "https://en.wikipedia.org/wiki/Rome"
   },
   {
     "id": "new-york",
     "name": "New York",
-    "wert": 8258035,
+    "wikidata": "Q60",
+    "wert": 8804190,
     "bild": "bilder/staedte/new-york.webp",
     "quelle": "https://en.wikipedia.org/wiki/New_York_City"
   },
   {
     "id": "tokio",
     "name": "Tokio",
-    "wert": 14187176,
+    "wikidata": "Q1490",
+    "wert": 14264798,
     "bild": "bilder/staedte/tokio.webp",
     "quelle": "https://en.wikipedia.org/wiki/Tokyo"
   },
   {
     "id": "sydney",
     "name": "Sydney",
+    "wikidata": "Q3130",
     "wert": 5450496,
     "bild": "bilder/staedte/sydney.webp",
     "quelle": "https://en.wikipedia.org/wiki/Sydney"
@@ -93,6 +106,7 @@
   {
     "id": "rio",
     "name": "Rio de Janeiro",
+    "wikidata": "Q8678",
     "wert": 6211223,
     "bild": "bilder/staedte/rio.webp",
     "quelle": "https://en.wikipedia.org/wiki/Rio_de_Janeiro"
@@ -100,27 +114,31 @@
   {
     "id": "kairo",
     "name": "Kairo",
-    "wert": 10230350,
+    "wikidata": "Q85",
+    "wert": 9801536,
     "bild": "bilder/staedte/kairo.webp",
     "quelle": "https://en.wikipedia.org/wiki/Cairo"
   },
   {
     "id": "zuerich",
     "name": "Zürich",
-    "wert": 427000,
+    "wikidata": "Q72",
+    "wert": 440935,
     "bild": "bilder/staedte/zuerich.webp",
     "quelle": "https://en.wikipedia.org/wiki/Zurich"
   },
   {
     "id": "barcelona",
     "name": "Barcelona",
-    "wert": 1660314,
+    "wikidata": "Q1492",
+    "wert": 1717247,
     "bild": "bilder/staedte/barcelona.webp",
     "quelle": "https://en.wikipedia.org/wiki/Barcelona"
   },
   {
     "id": "istanbul",
     "name": "Istanbul",
+    "wikidata": "Q406",
     "wert": 15655924,
     "bild": "bilder/staedte/istanbul.webp",
     "quelle": "https://en.wikipedia.org/wiki/Istanbul"
@@ -128,63 +146,72 @@
   {
     "id": "amsterdam",
     "name": "Amsterdam",
-    "wert": 931298,
+    "wikidata": "Q727",
+    "wert": 921468,
     "bild": "bilder/staedte/amsterdam.webp",
     "quelle": "https://en.wikipedia.org/wiki/Amsterdam"
   },
   {
     "id": "prag",
     "name": "Prag",
-    "wert": 1357326,
+    "wikidata": "Q1085",
+    "wert": 1397880,
     "bild": "bilder/staedte/prag.webp",
     "quelle": "https://en.wikipedia.org/wiki/Prague"
   },
   {
     "id": "dubai",
     "name": "Dubai",
-    "wert": 3604030,
+    "wikidata": "Q612",
+    "wert": 3944751,
     "bild": "bilder/staedte/dubai.webp",
     "quelle": "https://en.wikipedia.org/wiki/Dubai"
   },
   {
     "id": "madrid",
     "name": "Madrid",
-    "wert": 3416771,
+    "wikidata": "Q2807",
+    "wert": 3506730,
     "bild": "bilder/staedte/madrid.webp",
     "quelle": "https://en.wikipedia.org/wiki/Madrid"
   },
   {
     "id": "los-angeles",
     "name": "Los Angeles",
-    "wert": 3820914,
+    "wikidata": "Q65",
+    "wert": 3898747,
     "bild": "bilder/staedte/los-angeles.webp",
     "quelle": "https://en.wikipedia.org/wiki/Los_Angeles"
   },
   {
     "id": "mumbai",
     "name": "Mumbai",
-    "wert": 12442373,
+    "wikidata": "Q1156",
+    "wert": 15414288,
     "bild": "bilder/staedte/mumbai.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mumbai"
   },
   {
     "id": "singapur",
     "name": "Singapur",
-    "wert": 5917600,
+    "wikidata": "Q334",
+    "wert": 5866139,
     "bild": "bilder/staedte/singapur.webp",
     "quelle": "https://en.wikipedia.org/wiki/Singapore"
   },
   {
     "id": "kopenhagen",
     "name": "Kopenhagen",
-    "wert": 660842,
+    "wikidata": "Q1748",
+    "wert": 667099,
     "bild": "bilder/staedte/kopenhagen.webp",
     "quelle": "https://en.wikipedia.org/wiki/Copenhagen"
   },
   {
     "id": "venedig",
     "name": "Venedig",
-    "wert": 250369,
+    "wikidata": "Q641",
+    "wert": 249881,
     "bild": "bilder/staedte/venedig.webp",
     "quelle": "https://en.wikipedia.org/wiki/Venice"
   }

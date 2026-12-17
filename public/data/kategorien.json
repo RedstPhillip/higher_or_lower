@@ -10,7 +10,9 @@
     "mehr": "Mehr",
     "weniger": "Weniger",
     "farbe": "#ffb547",
-    "cover": "bilder/staedte/new-york.webp"
+    "cover": "bilder/staedte/new-york.webp",
+    "datenquelle": "wikidata",
+    "eigenschaft": "P1082"
   },
   {
     "id": "berge",
@@ -23,7 +25,9 @@
     "mehr": "Höher",
     "weniger": "Niedriger",
     "farbe": "#7cc4ff",
-    "cover": "bilder/berge/matterhorn.webp"
+    "cover": "bilder/berge/matterhorn.webp",
+    "datenquelle": "wikidata",
+    "eigenschaft": "P2044"
   },
   {
     "id": "tiere",

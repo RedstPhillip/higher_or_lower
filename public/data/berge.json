@@ -2,6 +2,7 @@
   {
     "id": "everest",
     "name": "Mount Everest",
+    "wikidata": "Q513",
     "wert": 8849,
     "bild": "bilder/berge/everest.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Everest"
@@ -9,6 +10,7 @@
   {
     "id": "k2",
     "name": "K2",
+    "wikidata": "Q43512",
     "wert": 8611,
     "bild": "bilder/berge/k2.webp",
     "quelle": "https://en.wikipedia.org/wiki/K2"
@@ -16,6 +18,7 @@
   {
     "id": "kangchendzoenga",
     "name": "Kangchendzönga",
+    "wikidata": "Q82019",
     "wert": 8586,
     "bild": "bilder/berge/kangchendzoenga.webp",
     "quelle": "https://en.wikipedia.org/wiki/Kangchenjunga"
@@ -23,6 +26,7 @@
   {
     "id": "mont-blanc",
     "name": "Mont Blanc",
+    "wikidata": "Q583",
     "wert": 4806,
     "bild": "bilder/berge/mont-blanc.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mont_Blanc"
@@ -30,6 +34,7 @@
   {
     "id": "matterhorn",
     "name": "Matterhorn",
+    "wikidata": "Q1374",
     "wert": 4478,
     "bild": "bilder/berge/matterhorn.webp",
     "quelle": "https://en.wikipedia.org/wiki/Matterhorn"
@@ -37,6 +42,7 @@
   {
     "id": "grossglockner",
     "name": "Großglockner",
+    "wikidata": "Q3388",
     "wert": 3798,
     "bild": "bilder/berge/grossglockner.webp",
     "quelle": "https://en.wikipedia.org/wiki/Grossglockner"
@@ -44,6 +50,7 @@
   {
     "id": "zugspitze",
     "name": "Zugspitze",
+    "wikidata": "Q3375",
     "wert": 2962,
     "bild": "bilder/berge/zugspitze.webp",
     "quelle": "https://en.wikipedia.org/wiki/Zugspitze"
@@ -51,6 +58,7 @@
   {
     "id": "kilimandscharo",
     "name": "Kilimandscharo",
+    "wikidata": "Q7296",
     "wert": 5895,
     "bild": "bilder/berge/kilimandscharo.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
@@ -58,6 +66,7 @@
   {
     "id": "denali",
     "name": "Denali",
+    "wikidata": "Q130018",
     "wert": 6190,
     "bild": "bilder/berge/denali.webp",
     "quelle": "https://en.wikipedia.org/wiki/Denali"
@@ -65,20 +74,23 @@
   {
     "id": "aconcagua",
     "name": "Aconcagua",
-    "wert": 6961,
+    "wikidata": "Q39739",
+    "wert": 6962,
     "bild": "bilder/berge/aconcagua.webp",
     "quelle": "https://en.wikipedia.org/wiki/Aconcagua"
   },
   {
     "id": "fuji",
     "name": "Fuji",
-    "wert": 3776,
+    "wikidata": "Q39231",
+    "wert": 3777,
     "bild": "bilder/berge/fuji.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Fuji"
   },
   {
     "id": "aetna",
     "name": "Ätna",
+    "wikidata": "Q16990",
     "wert": 3403,
     "bild": "bilder/berge/aetna.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Etna"
@@ -86,6 +98,7 @@
   {
     "id": "kosciuszko",
     "name": "Mount Kosciuszko",
+    "wikidata": "Q178167",
     "wert": 2228,
     "bild": "bilder/berge/kosciuszko.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Kosciuszko"
@@ -93,6 +106,7 @@
   {
     "id": "elbrus",
     "name": "Elbrus",
+    "wikidata": "Q43105",
     "wert": 5642,
     "bild": "bilder/berge/elbrus.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Elbrus"
@@ -100,13 +114,15 @@
   {
     "id": "rainier",
     "name": "Mount Rainier",
-    "wert": 4392,
+    "wikidata": "Q194057",
+    "wert": 4389,
     "bild": "bilder/berge/rainier.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Rainier"
   },
   {
     "id": "tafelberg",
     "name": "Tafelberg",
+    "wikidata": "Q213360",
     "wert": 1085,
     "bild": "bilder/berge/tafelberg.webp",
     "quelle": "https://en.wikipedia.org/wiki/Table_Mountain"
@@ -114,6 +130,7 @@
   {
     "id": "dachstein",
     "name": "Dachstein",
+    "wikidata": "Q686841",
     "wert": 2995,
     "bild": "bilder/berge/dachstein.webp",
     "quelle": "https://en.wikipedia.org/wiki/Hoher_Dachstein"
@@ -121,6 +138,7 @@
   {
     "id": "ben-nevis",
     "name": "Ben Nevis",
+    "wikidata": "Q104674",
     "wert": 1345,
     "bild": "bilder/berge/ben-nevis.webp",
     "quelle": "https://en.wikipedia.org/wiki/Ben_Nevis"
@@ -128,6 +146,7 @@
   {
     "id": "vesuv",
     "name": "Vesuv",
+    "wikidata": "Q524",
     "wert": 1281,
     "bild": "bilder/berge/vesuv.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
@@ -135,6 +154,7 @@
   {
     "id": "mount-kenya",
     "name": "Mount Kenya",
+    "wikidata": "Q172070",
     "wert": 5199,
     "bild": "bilder/berge/mount-kenya.webp",
     "quelle": "https://en.wikipedia.org/wiki/Mount_Kenya"
@@ -142,6 +162,7 @@
   {
     "id": "aoraki",
     "name": "Aoraki / Mount Cook",
+    "wikidata": "Q5059",
     "wert": 3724,
     "bild": "bilder/berge/aoraki.webp",
     "quelle": "https://en.wikipedia.org/wiki/Aoraki_/_Mount_Cook"
@@ -149,6 +170,7 @@
   {
     "id": "annapurna",
     "name": "Annapurna",
+    "wikidata": "Q16466024",
     "wert": 8091,
     "bild": "bilder/berge/annapurna.webp",
     "quelle": "https://en.wikipedia.org/wiki/Annapurna"
@@ -156,6 +178,7 @@
   {
     "id": "ortler",
     "name": "Ortler",
+    "wikidata": "Q650695",
     "wert": 3905,
     "bild": "bilder/berge/ortler.webp",
     "quelle": "https://en.wikipedia.org/wiki/Ortler"
@@ -163,6 +186,7 @@
   {
     "id": "wildspitze",
     "name": "Wildspitze",
+    "wikidata": "Q679277",
     "wert": 3768,
     "bild": "bilder/berge/wildspitze.webp",
     "quelle": "https://en.wikipedia.org/wiki/Wildspitze"
@@ -170,7 +194,8 @@
   {
     "id": "saentis",
     "name": "Säntis",
-    "wert": 2502,
+    "wikidata": "Q15224",
+    "wert": 2501,
     "bild": "bilder/berge/saentis.webp",
     "quelle": "https://en.wikipedia.org/wiki/S%C3%A4ntis"
   }
